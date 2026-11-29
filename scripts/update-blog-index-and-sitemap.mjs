@@ -90,11 +90,13 @@ console.log('Updated public/bai-viet/index.html');
 const coreUrls = [
   { loc: `${ORIGIN}/`, priority: '1.0', changefreq: 'weekly' },
   { loc: `${ORIGIN}/spa-thu-cung-binh-thanh/`, priority: '0.95', changefreq: 'weekly' },
+  { loc: `${ORIGIN}/tam-meo-binh-thanh/`, priority: '0.95', changefreq: 'weekly' },
   { loc: `${ORIGIN}/grooming-cho-meo-binh-thanh/`, priority: '0.95', changefreq: 'weekly' },
   { loc: `${ORIGIN}/khach-san-thu-cung-binh-thanh/`, priority: '0.95', changefreq: 'weekly' },
   { loc: `${ORIGIN}/khach-san-thu-cung-tet-binh-thanh/`, priority: '0.95', changefreq: 'weekly' },
   { loc: `${ORIGIN}/spa-cho-meo-don-noel-tet-binh-thanh/`, priority: '0.95', changefreq: 'weekly' },
   { loc: `${ORIGIN}/bang-gia-spa-thu-cung/`, priority: '0.95', changefreq: 'weekly' },
+  { loc: `${ORIGIN}/spa-thu-cung-phuong-gia-dinh/`, priority: '0.95', changefreq: 'weekly' },
   { loc: `${ORIGIN}/tam-cho-phuong-gia-dinh/`, priority: '0.95', changefreq: 'weekly' },
   { loc: `${ORIGIN}/tam-meo-phuong-gia-dinh/`, priority: '0.95', changefreq: 'weekly' },
   { loc: `${ORIGIN}/cat-tia-long-cho-phuong-gia-dinh/`, priority: '0.95', changefreq: 'weekly' },
