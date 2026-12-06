@@ -38,6 +38,8 @@ const urlList = [
   `https://${HOST}/tam-cho-meo-gan-cho-ba-chieu/`,
   `https://${HOST}/tam-cho-meo-gan-phan-xich-long-mieu-noi/`,
   `https://${HOST}/tam-cho-meo-gan-vinhomes-hang-xanh/`,
+  `https://${HOST}/spa-thu-cung-gan-cho-thi-nghe-van-thanh-thanh-da/`,
+  `https://${HOST}/spa-thu-cung-xo-viet-nghe-tinh-hutech-hang-xanh/`,
   `https://${HOST}/gioi-thieu/`,
   `https://${HOST}/lien-he/`,
   `https://${HOST}/dat-lich/`,

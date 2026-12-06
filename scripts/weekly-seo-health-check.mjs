@@ -51,6 +51,8 @@ const CORE_AND_WARD_PAGES = [
   { path: '/tam-cho-meo-gan-cho-ba-chieu/', needFaq: true },
   { path: '/tam-cho-meo-gan-phan-xich-long-mieu-noi/', needFaq: true },
   { path: '/tam-cho-meo-gan-vinhomes-hang-xanh/', needFaq: true },
+  { path: '/spa-thu-cung-gan-cho-thi-nghe-van-thanh-thanh-da/', needFaq: true },
+  { path: '/spa-thu-cung-xo-viet-nghe-tinh-hutech-hang-xanh/', needFaq: true },
   { path: '/dat-lich/', needFaq: false },
   { path: '/dat-phong/', needFaq: false },
   { path: '/gioi-thieu/', needFaq: true },

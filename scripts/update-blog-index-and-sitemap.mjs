@@ -121,6 +121,8 @@ const coreUrls = [
   { loc: `${ORIGIN}/tam-cho-meo-gan-cho-ba-chieu/`, priority: '0.95', changefreq: 'weekly' },
   { loc: `${ORIGIN}/tam-cho-meo-gan-phan-xich-long-mieu-noi/`, priority: '0.95', changefreq: 'weekly' },
   { loc: `${ORIGIN}/tam-cho-meo-gan-vinhomes-hang-xanh/`, priority: '0.95', changefreq: 'weekly' },
+  { loc: `${ORIGIN}/spa-thu-cung-gan-cho-thi-nghe-van-thanh-thanh-da/`, priority: '0.95', changefreq: 'weekly' },
+  { loc: `${ORIGIN}/spa-thu-cung-xo-viet-nghe-tinh-hutech-hang-xanh/`, priority: '0.95', changefreq: 'weekly' },
   { loc: `${ORIGIN}/dat-lich/`, priority: '0.9', changefreq: 'weekly' },
   { loc: `${ORIGIN}/dat-phong/`, priority: '0.9', changefreq: 'weekly' },
   { loc: `${ORIGIN}/gioi-thieu/`, priority: '0.85', changefreq: 'monthly' },
