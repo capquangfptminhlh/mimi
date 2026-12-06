@@ -93,6 +93,8 @@ const coreUrls = [
   { loc: `${ORIGIN}/tam-meo-binh-thanh/`, priority: '0.95', changefreq: 'weekly' },
   { loc: `${ORIGIN}/grooming-cho-meo-binh-thanh/`, priority: '0.95', changefreq: 'weekly' },
   { loc: `${ORIGIN}/khach-san-thu-cung-binh-thanh/`, priority: '0.95', changefreq: 'weekly' },
+  { loc: `${ORIGIN}/khach-san-cho-meo-binh-thanh/`, priority: '0.95', changefreq: 'weekly' },
+  { loc: `${ORIGIN}/pet-shop-binh-thanh/`, priority: '0.95', changefreq: 'weekly' },
   { loc: `${ORIGIN}/khach-san-thu-cung-tet-binh-thanh/`, priority: '0.95', changefreq: 'weekly' },
   { loc: `${ORIGIN}/spa-cho-meo-don-noel-tet-binh-thanh/`, priority: '0.95', changefreq: 'weekly' },
   { loc: `${ORIGIN}/bang-gia-spa-thu-cung/`, priority: '0.95', changefreq: 'weekly' },

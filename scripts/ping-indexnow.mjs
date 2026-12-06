@@ -10,6 +10,8 @@ const urlList = [
   `https://${HOST}/tam-meo-binh-thanh/`,
   `https://${HOST}/grooming-cho-meo-binh-thanh/`,
   `https://${HOST}/khach-san-thu-cung-binh-thanh/`,
+  `https://${HOST}/khach-san-cho-meo-binh-thanh/`,
+  `https://${HOST}/pet-shop-binh-thanh/`,
   `https://${HOST}/khach-san-thu-cung-tet-binh-thanh/`,
   `https://${HOST}/spa-cho-meo-don-noel-tet-binh-thanh/`,
   `https://${HOST}/bang-gia-spa-thu-cung/`,

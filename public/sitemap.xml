@@ -44,7 +44,19 @@
   </url>
   <url>
     <loc>https://lumipet.vn/khach-san-thu-cung-binh-thanh/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://lumipet.vn/khach-san-cho-meo-binh-thanh/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://lumipet.vn/pet-shop-binh-thanh/</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
