@@ -23,6 +23,7 @@ const CORE_AND_WARD_PAGES = [
   { path: '/tam-meo-binh-thanh/', needFaq: true },
   { path: '/grooming-cho-meo-binh-thanh/', needFaq: true },
   { path: '/khach-san-thu-cung-binh-thanh/', needFaq: true },
+  { path: '/gui-cho-meo-binh-thanh/', needFaq: true },
   { path: '/khach-san-cho-meo-binh-thanh/', needFaq: true },
   { path: '/pet-shop-binh-thanh/', needFaq: true },
   { path: '/khach-san-thu-cung-tet-binh-thanh/', needFaq: true },

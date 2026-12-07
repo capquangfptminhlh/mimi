@@ -2219,6 +2219,7 @@ export default function App() {
           <div>
             <h4 className="text-sm font-bold uppercase tracking-wider text-gray-700 mb-4">Dịch vụ Phường Gia Định</h4>
             <div className="flex flex-col space-y-2.5 text-xs text-gray-500 font-medium">
+              <a href="/spa-thu-cung-phuong-gia-dinh/" className="hover:text-orange-500 transition-colors">Spa thú cưng Phường Gia Định</a>
               <a href="/tam-cho-phuong-gia-dinh/" className="hover:text-orange-500 transition-colors">Tắm chó Phường Gia Định (từ 140k)</a>
               <a href="/tam-meo-phuong-gia-dinh/" className="hover:text-orange-500 transition-colors">Tắm mèo Phường Gia Định (từ 160k)</a>
               <a href="/cat-tia-long-cho-phuong-gia-dinh/" className="hover:text-orange-500 transition-colors">Cắt tỉa lông chó Phường Gia Định (từ 290k)</a>
@@ -2233,7 +2234,10 @@ export default function App() {
             <div className="flex flex-col space-y-2.5 text-xs text-gray-500 font-medium">
               <a href="/spa-thu-cung-binh-thanh/" className="hover:text-orange-500 transition-colors">Spa thú cưng Bình Thạnh</a>
               <a href="/grooming-cho-meo-binh-thanh/" className="hover:text-orange-500 transition-colors">Grooming cắt tỉa &amp; cạo lông chó mèo</a>
-              <a href="/khach-san-thu-cung-binh-thanh/" className="hover:text-orange-500 transition-colors">Khách sạn chó mèo 24/7 Bình Thạnh</a>
+              <a href="/khach-san-thu-cung-binh-thanh/" className="hover:text-orange-500 transition-colors">Khách sạn thú cưng Bình Thạnh 24/7</a>
+              <a href="/gui-cho-meo-binh-thanh/" className="hover:text-orange-500 transition-colors">Gửi chó mèo Bình Thạnh (Qua đêm 24/7)</a>
+              <a href="/khach-san-cho-meo-binh-thanh/" className="hover:text-orange-500 transition-colors">Khách sạn cho mèo phòng riêng 24/7</a>
+              <a href="/pet-shop-binh-thanh/" className="hover:text-orange-500 transition-colors">Pet Shop Bình Thạnh (Hạt, Pate, Phụ kiện)</a>
               <a href="/gioi-thieu/" className="hover:text-orange-500 transition-colors">Giới thiệu &amp; Hồ sơ Lumi Pet</a>
               <a href="/bai-viet/" className="hover:text-orange-500 transition-colors">Kiến thức chăm sóc chó mèo</a>
             </div>
@@ -2274,6 +2278,8 @@ export default function App() {
         <div className="max-w-7xl mx-auto mt-2.5 flex flex-wrap items-center justify-center gap-x-3.5 gap-y-1.5 text-[11px] text-gray-500 font-semibold">
           <span className="text-gray-700 font-extrabold">Địa danh &amp; Quận cũ:</span>
           <a href="/tam-cho-meo-gan-cho-ba-chieu/" className="hover:text-orange-600 transition-colors">Gần Chợ Bà Chiểu (300m)</a>
+          <a href="/spa-thu-cung-gan-cho-thi-nghe-van-thanh-thanh-da/" className="hover:text-orange-600 transition-colors">Chợ Thị Nghè – Văn Thánh – Thanh Đa</a>
+          <a href="/spa-thu-cung-xo-viet-nghe-tinh-hutech-hang-xanh/" className="hover:text-orange-600 transition-colors">Xô Viết Nghệ Tĩnh – Hutech – Hàng Xanh</a>
           <a href="/tam-cho-meo-gan-phan-xich-long-mieu-noi/" className="hover:text-orange-600 transition-colors">Gần Phan Xích Long – Miếu Nổi</a>
           <a href="/tam-cho-meo-gan-vinhomes-hang-xanh/" className="hover:text-orange-600 transition-colors">Gần Vinhomes – Hàng Xanh</a>
           <a href="/spa-thu-cung-quan-phu-nhuan/" className="hover:text-orange-600 transition-colors">Quận Phú Nhuận</a>
@@ -2286,6 +2292,13 @@ export default function App() {
           <span className="text-gray-700 font-extrabold">Mùa cao điểm Noel 2026 &amp; Tết 2027:</span>
           <a href="/khach-san-thu-cung-tet-binh-thanh/" className="hover:underline">Khách sạn thú cưng &amp; Gửi chó mèo Tết 2027</a>
           <a href="/spa-cho-meo-don-noel-tet-binh-thanh/" className="hover:underline">Tắm &amp; Cắt tỉa chó mèo đón Noel, Tết</a>
+        </div>
+        <div className="max-w-7xl mx-auto mt-2.5 flex flex-wrap items-center justify-center gap-x-4 gap-y-1.5 text-[11px] text-gray-500 font-semibold">
+          <span className="text-gray-700 font-extrabold">English / Expat Services (HCMC):</span>
+          <a href="/en/" className="hover:text-orange-600 transition-colors">English Hub (Ho Chi Minh City)</a>
+          <a href="/pet-grooming-binh-thanh-thao-dien/" className="hover:text-orange-600 transition-colors">Pet Grooming Binh Thanh · Thao Dien</a>
+          <a href="/pet-hotel-saigon-ho-chi-minh/" className="hover:text-orange-600 transition-colors">24/7 Pet Hotel Saigon</a>
+          <a href="/bai-viet/pet-shop-food-accessories-delivery-binh-thanh-thao-dien/" className="hover:text-orange-600 transition-colors">Pet Shop &amp; Delivery</a>
         </div>
       </footer>
 
