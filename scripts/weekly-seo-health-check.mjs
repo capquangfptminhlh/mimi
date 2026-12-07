@@ -60,6 +60,9 @@ const CORE_AND_WARD_PAGES = [
   { path: '/gioi-thieu/', needFaq: true },
   { path: '/lien-he/', needFaq: true },
   { path: '/bai-viet/', needFaq: false },
+  { path: '/en/', needFaq: true },
+  { path: '/pet-grooming-binh-thanh-thao-dien/', needFaq: true },
+  { path: '/pet-hotel-saigon-ho-chi-minh/', needFaq: true },
 ];
 
 const FEEDS = [

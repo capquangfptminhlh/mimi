@@ -74,6 +74,12 @@ const urlList = [
   `https://${HOST}/bai-viet/tam-cat-tia-cho-meo-city-garden-soho-premier-wilton-tower/`,
   `https://${HOST}/bai-viet/spa-gui-cho-meo-richmond-city-saigonres-plaza-nguyen-xi/`,
   `https://${HOST}/bai-viet/spa-tam-cho-meo-botanic-towers-orchard-garden-phan-xich-long/`,
+  `https://${HOST}/en/`,
+  `https://${HOST}/pet-grooming-binh-thanh-thao-dien/`,
+  `https://${HOST}/pet-hotel-saigon-ho-chi-minh/`,
+  `https://${HOST}/bai-viet/pet-shop-food-accessories-delivery-binh-thanh-thao-dien/`,
+  `https://${HOST}/bai-viet/expat-pet-care-vinhomes-saigon-pearl-thao-dien-guide/`,
+  `https://${HOST}/bai-viet/hand-dried-cat-grooming-separate-cat-hotel-saigon/`,
   `https://${HOST}/llms.txt`,
   `https://${HOST}/llms-full.txt`,
 ];

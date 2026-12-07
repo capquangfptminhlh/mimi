@@ -5,7 +5,7 @@ const PUBLIC_DIR = path.resolve('public');
 const BLOG_INDEX = path.join(PUBLIC_DIR, 'bai-viet', 'index.html');
 const SITEMAP_PATH = path.join(PUBLIC_DIR, 'sitemap.xml');
 const ORIGIN = 'https://lumipet.vn';
-const TODAY = '2026-11-25';
+const TODAY = '2026-12-07';
 
 // 1. Update public/bai-viet/index.html (CollectionPage + ItemList + feature new AEO/GEO articles)
 let html = fs.readFileSync(BLOG_INDEX, 'utf8').replace(/\r\n/g, '\n');
@@ -41,6 +41,9 @@ const newSchema = `<script type="application/ld+json">\n${JSON.stringify(
         { '@type': 'ListItem', position: 15, name: 'Cạo lông mèo Bình Thạnh giá bao nhiêu?', url: `${ORIGIN}/bai-viet/cao-long-meo-binh-thanh-gia-bao-nhieu/` },
         { '@type': 'ListItem', position: 16, name: 'Tắm mèo Anh lông ngắn, lông dài sạch nhờn đuôi', url: `${ORIGIN}/bai-viet/tam-meo-anh-long-ngan-long-dai-het-nhon-duoi/` },
         { '@type': 'ListItem', position: 17, name: 'Vắt tuyến hôi cho chó: khi nào cần & giá tại Bình Thạnh', url: `${ORIGIN}/bai-viet/vat-tuyen-hoi-cho-khi-nao-can/` },
+        { '@type': 'ListItem', position: 18, name: 'Expat Guide: Dog & Cat Grooming, Hotel Near Vinhomes & Thao Dien', url: `${ORIGIN}/bai-viet/expat-pet-care-vinhomes-saigon-pearl-thao-dien-guide/` },
+        { '@type': 'ListItem', position: 19, name: 'Stress-Free Hand-Dried Cat Grooming & Quiet Cat Hotel HCMC', url: `${ORIGIN}/bai-viet/hand-dried-cat-grooming-separate-cat-hotel-saigon/` },
+        { '@type': 'ListItem', position: 20, name: 'Pet Shop Ho Chi Minh: Royal Canin, SmartHeart, Whiskas & Delivery', url: `${ORIGIN}/bai-viet/pet-shop-food-accessories-delivery-binh-thanh-thao-dien/` },
       ],
     },
   },
@@ -80,9 +83,14 @@ const newCards = `<section><h2>Mới cập nhật (Cẩm Nang Tuyến Đường 
 <a class="blog-card" href="./tam-cat-tia-cho-meo-city-garden-soho-premier-wilton-tower/"><img src="../images/bai-condo-city-garden.jpg" alt="Tắm và cắt tỉa chó mèo City Garden Wilton Tower Soho Premier" loading="lazy"><div class="blog-card-body"><span class="blog-card-tag">Chung Cư · Hàng Xanh – D1</span><h2>Tắm &amp; Cắt Tỉa Chó Mèo City Garden, Wilton Tower, Soho</h2><p>Chỉ 5–6 phút sang 27 Võ Trường Toản, giá cắt tỉa 2026 minh bạch 290k–850k theo cân nặng.</p></div></a>
 <a class="blog-card" href="./spa-gui-cho-meo-richmond-city-saigonres-plaza-nguyen-xi/"><img src="../images/bai-condo-richmond.jpg" alt="Spa và gửi chó mèo Richmond City Saigonres Plaza Nguyễn Xí" loading="lazy"><div class="blog-card-body"><span class="blog-card-tag">Chung Cư · Nguyễn Xí – Chu Văn An</span><h2>Spa &amp; Gửi Chó Mèo Richmond City, Saigonres Plaza Nguyễn Xí</h2><p>Hướng dẫn đi nhánh Chu Văn An tránh kẹt Đinh Bộ Lĩnh, tắm tới 21h và Hotel gửi dài ngày giảm 5–8%.</p></div></a>
 <a class="blog-card" href="./spa-tam-cho-meo-botanic-towers-orchard-garden-phan-xich-long/"><img src="../images/bai-condo-botanic.jpg" alt="Spa tắm chó mèo Botanic Towers Orchard Garden Miếu Nổi" loading="lazy"><div class="blog-card-body"><span class="blog-card-tag">Chung Cư · Phú Nhuận – Miếu Nổi</span><h2>Spa Tắm Chó Mèo Botanic Towers, Orchard Garden, Miếu Nổi</h2><p>Chỉ 1 trục thẳng Phan Đăng Lưu 4–6 phút sang Lumi Pet: tắm chó 140k, tắm mèo 160k, cắt tỉa 290k.</p></div></a>
+</div></section>
+<section id="english-expat"><h2>Expat Pet Care Guides (English · Binh Thanh · Thao Dien · HCMC)</h2><div class="blog-grid">
+<a class="blog-card" href="./pet-shop-food-accessories-delivery-binh-thanh-thao-dien/"><img src="../images/pet-real-72.jpg" alt="Expat pet shop Ho Chi Minh City kibble pate shampoo and accessories" loading="lazy"><div class="blog-card-body"><span class="blog-card-tag">Expat EN · Pet Shop</span><h2>Pet Shop Ho Chi Minh: Royal Canin, SmartHeart &amp; Delivery</h2><p>In-stock dog/cat kibble, Whiskas pate, Keratin SOS shampoo &amp; harnesses open daily until 21:00 near Thao Dien.</p></div></a>
+<a class="blog-card" href="./expat-pet-care-vinhomes-saigon-pearl-thao-dien-guide/"><img src="../images/pet-real-73.jpg" alt="Expat pet grooming and 24/7 hotel near Vinhomes Central Park Saigon Pearl Thao Dien" loading="lazy"><div class="blog-card-body"><span class="blog-card-tag">Expat EN · Vinhomes &amp; Thao Dien</span><h2>Expat Guide: Grooming &amp; Hotel Near Vinhomes &amp; Thao Dien</h2><p>Grab routes (5–12 mins), transparent VND pricing without markups &amp; 100% hand-dried coat safety.</p></div></a>
+<a class="blog-card" href="./hand-dried-cat-grooming-separate-cat-hotel-saigon/"><img src="../images/pet-real-74.jpg" alt="Stress-free cat grooming and separate quiet cat hotel in Ho Chi Minh City" loading="lazy"><div class="blog-card-body"><span class="blog-card-tag">Expat EN · Cat Care</span><h2>Cat Grooming (100% Hand-Dried) &amp; Separate Cat Hotel HCMC</h2><p>Quiet dog-free wing, zero cage dryers, tail-grease wash from 160k &amp; private A/C cat cabins from 100k/day.</p></div></a>
 </div></section>`;
 
-html = html.replace(/<section><h2>Mới cập nhật[\s\S]*?<\/div><\/section>(?:\s*<section id="chung-cu">[\s\S]*?<\/div><\/section>)?/, newCards);
+html = html.replace(/<section><h2>Mới cập nhật[\s\S]*?<\/div><\/section>(?:\s*<section id="chung-cu">[\s\S]*?<\/div><\/section>)?(?:\s*<section id="english-expat">[\s\S]*?<\/div><\/section>)?/, newCards);
 fs.writeFileSync(BLOG_INDEX, html, 'utf8');
 console.log('Updated public/bai-viet/index.html');
 
@@ -130,6 +138,9 @@ const coreUrls = [
   { loc: `${ORIGIN}/gioi-thieu/`, priority: '0.85', changefreq: 'monthly' },
   { loc: `${ORIGIN}/lien-he/`, priority: '0.85', changefreq: 'monthly' },
   { loc: `${ORIGIN}/bai-viet/`, priority: '0.85', changefreq: 'weekly' },
+  { loc: `${ORIGIN}/en/`, priority: '0.95', changefreq: 'weekly' },
+  { loc: `${ORIGIN}/pet-grooming-binh-thanh-thao-dien/`, priority: '0.95', changefreq: 'weekly' },
+  { loc: `${ORIGIN}/pet-hotel-saigon-ho-chi-minh/`, priority: '0.95', changefreq: 'weekly' },
 ];
 
 const blogDir = path.join(PUBLIC_DIR, 'bai-viet');
@@ -178,6 +189,9 @@ for (const slug of blogSlugs) {
     'tam-cat-tia-cho-meo-city-garden-soho-premier-wilton-tower',
     'spa-gui-cho-meo-richmond-city-saigonres-plaza-nguyen-xi',
     'spa-tam-cho-meo-botanic-towers-orchard-garden-phan-xich-long',
+    'pet-shop-food-accessories-delivery-binh-thanh-thao-dien',
+    'expat-pet-care-vinhomes-saigon-pearl-thao-dien-guide',
+    'hand-dried-cat-grooming-separate-cat-hotel-saigon',
   ].includes(slug);
 
   blogUrls.push({
