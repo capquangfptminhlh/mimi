@@ -64,6 +64,7 @@ const CORE_AND_WARD_PAGES = [
   { path: '/en/', needFaq: true },
   { path: '/pet-grooming-binh-thanh-thao-dien/', needFaq: true },
   { path: '/pet-hotel-saigon-ho-chi-minh/', needFaq: true },
+  { path: '/pet-shop-ho-chi-minh/', needFaq: true },
 ];
 
 const FEEDS = [

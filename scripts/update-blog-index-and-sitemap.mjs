@@ -5,7 +5,7 @@ const PUBLIC_DIR = path.resolve('public');
 const BLOG_INDEX = path.join(PUBLIC_DIR, 'bai-viet', 'index.html');
 const SITEMAP_PATH = path.join(PUBLIC_DIR, 'sitemap.xml');
 const ORIGIN = 'https://lumipet.vn';
-const TODAY = '2026-12-07';
+const TODAY = '2026-12-10';
 
 // 1. Update public/bai-viet/index.html (CollectionPage + ItemList + feature new AEO/GEO articles)
 let html = fs.readFileSync(BLOG_INDEX, 'utf8').replace(/\r\n/g, '\n');
@@ -44,6 +44,8 @@ const newSchema = `<script type="application/ld+json">\n${JSON.stringify(
         { '@type': 'ListItem', position: 18, name: 'Expat Guide: Dog & Cat Grooming, Hotel Near Vinhomes & Thao Dien', url: `${ORIGIN}/bai-viet/expat-pet-care-vinhomes-saigon-pearl-thao-dien-guide/` },
         { '@type': 'ListItem', position: 19, name: 'Stress-Free Hand-Dried Cat Grooming & Quiet Cat Hotel HCMC', url: `${ORIGIN}/bai-viet/hand-dried-cat-grooming-separate-cat-hotel-saigon/` },
         { '@type': 'ListItem', position: 20, name: 'Pet Shop Ho Chi Minh: Royal Canin, SmartHeart, Whiskas & Delivery', url: `${ORIGIN}/bai-viet/pet-shop-food-accessories-delivery-binh-thanh-thao-dien/` },
+        { '@type': 'ListItem', position: 21, name: 'Cửa hàng thú cưng & Pet Shop Bình Thạnh mở đến 21h', url: `${ORIGIN}/bai-viet/cua-hang-thu-cung-pet-shop-binh-thanh-thuc-an-phu-kien/` },
+        { '@type': 'ListItem', position: 22, name: '6 Tiêu chuẩn chọn Khách sạn thú cưng Bình Thạnh an toàn', url: `${ORIGIN}/bai-viet/tieu-chuan-chon-khach-san-thu-cung-binh-thanh-an-toan/` },
       ],
     },
   },
@@ -76,6 +78,8 @@ const newCards = `<section><h2>Mới cập nhật (Cẩm Nang Tuyến Đường 
 <a class="blog-card" href="./cao-long-meo-binh-thanh-gia-bao-nhieu/"><img src="../images/bai-cao-long-meo.jpg" alt="Cạo lông mèo Bình Thạnh giá bao nhiêu" loading="lazy"><div class="blog-card-body"><span class="blog-card-tag">Spa Mèo · Cạo Lông</span><h2>Cạo lông mèo Bình Thạnh giá bao nhiêu?</h2><p>Combo tắm + cạo mèo 250k–380k tại khu riêng yên tĩnh, tông đơ êm giữ độ dài an toàn.</p></div></a>
 <a class="blog-card" href="./tam-meo-anh-long-ngan-long-dai-het-nhon-duoi/"><img src="../images/bai-tam-meo-anh-nhon-duoi.jpg" alt="Tắm mèo Anh lông ngắn lông dài sạch nhờn đuôi" loading="lazy"><div class="blog-card-body"><span class="blog-card-tag">Spa Mèo · ALN / ALD</span><h2>Tắm mèo Anh lông ngắn, lông dài sạch nhờn đuôi</h2><p>Xử lý bết dầu gốc đuôi, giảm rụng lông và sấy tay 100% không stress từ 160k–270k.</p></div></a>
 <a class="blog-card" href="./vat-tuyen-hoi-cho-khi-nao-can/"><img src="../images/bai-vat-tuyen-hoi-cho.jpg" alt="Vắt tuyến hôi cho chó tại Bình Thạnh" loading="lazy"><div class="blog-card-body"><span class="blog-card-tag">Chăm Sóc Chó · Vệ Sinh</span><h2>Vắt tuyến hôi cho chó: khi nào cần &amp; lưu ý an toàn</h2><p>4 dấu hiệu chó đầy tuyến hôi và lưu ý bước vắt tuyến hôi đã bao gồm sẵn trong gói tắm.</p></div></a>
+<a class="blog-card" href="./cua-hang-thu-cung-pet-shop-binh-thanh-thuc-an-phu-kien/"><img src="../images/pet-real-77.jpg" alt="Cửa hàng thú cưng Pet Shop Bình Thạnh mở đến 21h" loading="lazy"><div class="blog-card-body"><span class="blog-card-tag">Pet Shop · Bình Thạnh</span><h2>Cửa hàng thú cưng &amp; Pet Shop Bình Thạnh mở đến 21h</h2><p>Bảng giá công khai 10 món thiết yếu: Royal Canin 185k, SmartHeart 240k, Whiskas 32k, SOS 195k.</p></div></a>
+<a class="blog-card" href="./tieu-chuan-chon-khach-san-thu-cung-binh-thanh-an-toan/"><img src="../images/pet-real-78.jpg" alt="6 Tiêu chuẩn chọn Khách sạn thú cưng Bình Thạnh an toàn" loading="lazy"><div class="blog-card-body"><span class="blog-card-tag">Pet Hotel 24/7 · Tiêu chuẩn</span><h2>6 Tiêu chuẩn chọn Khách sạn thú cưng Bình Thạnh an toàn</h2><p>Phòng riêng tách mèo, máy lạnh 24/24, trực đêm 24/7 và quay video Zalo mỗi ngày từ 100k.</p></div></a>
 </div></section>
 <section id="chung-cu"><h2>Cẩm Nang Riêng Cho Cư Dân Chung Cư Bình Thạnh &amp; Phú Nhuận (4–9 Phút)</h2><div class="blog-grid">
 <a class="blog-card" href="./tam-cho-meo-cu-dan-vinhomes-central-park-landmark-81/"><img src="../images/bai-condo-vinhomes.jpg" alt="Tắm chó mèo cư dân Vinhomes Central Park Landmark 81" loading="lazy"><div class="blog-card-body"><span class="blog-card-tag">Chung Cư · Vinhomes Central Park</span><h2>Tắm Chó Mèo Cư Dân Vinhomes Central Park &amp; Landmark 81</h2><p>Lộ trình 7–9 phút dễ dừng ô tô đón trả chó lớn tới 25kg, sấy tay 100% và Pet Hotel 24/7.</p></div></a>
@@ -142,6 +146,7 @@ const coreUrls = [
   { loc: `${ORIGIN}/en/`, priority: '0.95', changefreq: 'weekly' },
   { loc: `${ORIGIN}/pet-grooming-binh-thanh-thao-dien/`, priority: '0.95', changefreq: 'weekly' },
   { loc: `${ORIGIN}/pet-hotel-saigon-ho-chi-minh/`, priority: '0.95', changefreq: 'weekly' },
+  { loc: `${ORIGIN}/pet-shop-ho-chi-minh/`, priority: '0.95', changefreq: 'weekly' },
 ];
 
 const blogDir = path.join(PUBLIC_DIR, 'bai-viet');
@@ -193,6 +198,8 @@ for (const slug of blogSlugs) {
     'pet-shop-food-accessories-delivery-binh-thanh-thao-dien',
     'expat-pet-care-vinhomes-saigon-pearl-thao-dien-guide',
     'hand-dried-cat-grooming-separate-cat-hotel-saigon',
+    'cua-hang-thu-cung-pet-shop-binh-thanh-thuc-an-phu-kien',
+    'tieu-chuan-chon-khach-san-thu-cung-binh-thanh-an-toan',
   ].includes(slug);
 
   blogUrls.push({

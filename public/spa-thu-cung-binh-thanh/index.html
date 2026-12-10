@@ -19,25 +19,36 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Service",
-    "@id": "https://lumipet.vn/spa-thu-cung-binh-thanh/#service",
-    "name": "Spa tắm vệ sinh thú cưng Bình Thạnh - Lumi Pet",
-    "serviceType": "Tắm vệ sinh chó mèo trọn gói 10 bước",
-    "provider": { "@id": "https://lumipet.vn/#business" },
-    "areaServed": [
-      {"@type": "AdministrativeArea", "name": "Quận Bình Thạnh, TP. Hồ Chí Minh"},
-      {"@type": "AdministrativeArea", "name": "Quận Phú Nhuận, TP. Hồ Chí Minh"},
-      {"@type": "AdministrativeArea", "name": "Quận 1, TP. Hồ Chí Minh"},
-      {"@type": "AdministrativeArea", "name": "Quận Gò Vấp, TP. Hồ Chí Minh"}
-    ],
-    "offers": {
-      "@type": "AggregateOffer",
-      "lowPrice": "140000",
-      "highPrice": "850000",
-      "priceCurrency": "VND",
-      "offerCount": "24"
-    },
-    "url": "https://lumipet.vn/spa-thu-cung-binh-thanh/"
+    "@graph": [
+      {
+        "@type": "Service",
+        "@id": "https://lumipet.vn/spa-thu-cung-binh-thanh/#service",
+        "name": "Spa tắm vệ sinh thú cưng Bình Thạnh - Lumi Pet",
+        "serviceType": "Spa thú cưng Bình Thạnh, tắm chó mèo 10 bước sấy tay 100%",
+        "provider": { "@id": "https://lumipet.vn/#business" },
+        "areaServed": [
+          {"@type": "AdministrativeArea", "name": "Quận Bình Thạnh, TP. Hồ Chí Minh"},
+          {"@type": "AdministrativeArea", "name": "Quận Phú Nhuận, TP. Hồ Chí Minh"},
+          {"@type": "AdministrativeArea", "name": "Quận 1, TP. Hồ Chí Minh"},
+          {"@type": "AdministrativeArea", "name": "Quận Gò Vấp, TP. Hồ Chí Minh"}
+        ],
+        "offers": {
+          "@type": "AggregateOffer",
+          "lowPrice": "140000",
+          "highPrice": "850000",
+          "priceCurrency": "VND",
+          "offerCount": "24"
+        },
+        "url": "https://lumipet.vn/spa-thu-cung-binh-thanh/"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://lumipet.vn/"},
+          {"@type": "ListItem", "position": 2, "name": "Spa thú cưng Bình Thạnh"}
+        ]
+      }
+    ]
   }
   </script>
 </head>
@@ -181,6 +192,19 @@
     </section>
 
 
+
+    <section class="panel span-12">
+      <h2>So sánh tiêu chuẩn Spa thú cưng Lumi Pet Bình Thạnh vs Tắm thông thường</h2>
+      <table class="price-table">
+        <thead><tr><th>Tiêu chí dịch vụ</th><th>Lumi Pet Spa (27 Võ Trường Toản)</th><th>Tiệm tắm công nghiệp thông thường</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Phương pháp sấy khô</strong></td><td>Thợ sấy tay 100% bằng máy ion gió ấm, chải tơi từng lớp</td><td>Nhốt lồng sấy nhiệt kín dễ gây stress hoặc sốc nhiệt</td></tr>
+          <tr><td><strong>Cắt móng · Nhổ tai · Vắt tuyến hôi</strong></td><td>Đã bao gồm <strong>trọn gói 0đ</strong> trong mọi gói tắm</td><td>Thường tách tính thêm 100.000đ–190.000đ tiền lẻ</td></tr>
+          <tr><td><strong>Không gian cho Mèo</strong></td><td><a href="../tam-meo-binh-thanh/">Khu tắm mèo tách biệt khu chó</a> hạn chế tiếng sủa</td><td>Làm chung bàn cạnh chó lớn dễ làm mèo hoảng</td></tr>
+          <tr><td><strong>Minh bạch bảng giá</strong></td><td>8 mốc cân nặng chó (140k–550k) &amp; 3 mốc mèo (160k–270k)</td><td>Báo giá cảm tính tại quầy dễ phát sinh</td></tr>
+        </tbody>
+      </table>
+    </section>
 
     <section class="panel span-12">
       <h2>Câu hỏi thường gặp về Spa thú cưng Bình Thạnh</h2>

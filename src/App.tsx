@@ -2233,6 +2233,7 @@ export default function App() {
             <h4 className="text-sm font-bold uppercase tracking-wider text-gray-700 mb-4">Spa &amp; Hotel Bình Thạnh</h4>
             <div className="flex flex-col space-y-2.5 text-xs text-gray-500 font-medium">
               <a href="/spa-thu-cung-binh-thanh/" className="hover:text-orange-500 transition-colors">Spa thú cưng Bình Thạnh</a>
+              <a href="/tam-meo-binh-thanh/" className="hover:text-orange-500 transition-colors">Tắm mèo Bình Thạnh (Sấy tay 160k)</a>
               <a href="/grooming-cho-meo-binh-thanh/" className="hover:text-orange-500 transition-colors">Grooming cắt tỉa &amp; cạo lông chó mèo</a>
               <a href="/khach-san-thu-cung-binh-thanh/" className="hover:text-orange-500 transition-colors">Khách sạn thú cưng Bình Thạnh 24/7</a>
               <a href="/gui-cho-meo-binh-thanh/" className="hover:text-orange-500 transition-colors">Gửi chó mèo Bình Thạnh (Qua đêm 24/7)</a>
@@ -2298,7 +2299,8 @@ export default function App() {
           <a href="/en/" className="hover:text-orange-600 transition-colors">English Hub (Ho Chi Minh City)</a>
           <a href="/pet-grooming-binh-thanh-thao-dien/" className="hover:text-orange-600 transition-colors">Pet Grooming Binh Thanh · Thao Dien</a>
           <a href="/pet-hotel-saigon-ho-chi-minh/" className="hover:text-orange-600 transition-colors">24/7 Pet Hotel Saigon</a>
-          <a href="/bai-viet/pet-shop-food-accessories-delivery-binh-thanh-thao-dien/" className="hover:text-orange-600 transition-colors">Pet Shop &amp; Delivery</a>
+          <a href="/pet-shop-ho-chi-minh/" className="hover:text-orange-600 transition-colors">Pet Shop Ho Chi Minh</a>
+          <a href="/bai-viet/pet-shop-food-accessories-delivery-binh-thanh-thao-dien/" className="hover:text-orange-600 transition-colors">Expat Delivery Guide</a>
         </div>
       </footer>
 
