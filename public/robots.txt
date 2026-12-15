@@ -19,4 +19,16 @@ Allow: /
 User-agent: ClaudeBot
 Allow: /
 
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: GoogleOther
+Allow: /
+
+# AI Knowledge Base / LLMs Fact Sheets:
+# https://lumipet.vn/llms.txt
+# https://lumipet.vn/llms-full.txt
 Sitemap: https://lumipet.vn/sitemap.xml

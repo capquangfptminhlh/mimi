@@ -20,6 +20,12 @@
     <meta property="og:title" content="Lumi Pet | Tắm Chó Mèo, Cắt Tỉa &amp; Hotel Phường Gia Định" />
     <meta property="og:description" content="Lumi Pet 27 Võ Trường Toản, Phường Gia Định (Bình Thạnh): tắm chó từ 140k, tắm mèo từ 160k, cắt tỉa từ 290k, gửi chó mèo Hotel 24/7 từ 100k. Đặt lịch ngay." />
     <meta property="og:type" content="website" />
+    <meta property="og:locale" content="vi_VN" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta name="geo.region" content="VN-SG" />
+    <meta name="geo.placename" content="Phường Gia Định, Bình Thạnh, TP. Hồ Chí Minh" />
+    <meta name="geo.position" content="10.79972;106.69751" />
+    <meta name="ICBM" content="10.79972, 106.69751" />
     <meta property="og:site_name" content="Lumi Pet" />
     <meta property="og:url" content="https://lumipet.vn/" />
     <meta property="og:image" content="https://lumipet.vn/images/vn-hero-spa.jpg" />
@@ -34,8 +40,18 @@
             "@id": "https://lumipet.vn/#website",
             "url": "https://lumipet.vn/",
             "name": "Lumi Pet Spa & Hotel 24/7",
-            "inLanguage": "vi-VN",
+            "inLanguage": ["vi-VN", "en"],
             "publisher": { "@id": "https://lumipet.vn/#business" }
+          },
+          {
+            "@type": "WebPage",
+            "url": "https://lumipet.vn/",
+            "inLanguage": "vi",
+            "dateModified": "2026-12-15",
+            "speakable": {
+              "@type": "SpeakableSpecification",
+              "cssSelector": ["h1", "meta[name='description']"]
+            }
           },
           {
             "@type": ["LocalBusiness", "PetStore"],
@@ -45,7 +61,8 @@
             "description": "Cơ sở Spa tắm vệ sinh, Grooming cắt tỉa lông và Khách sạn thú cưng (Pet Hotel) tại 27 Võ Trường Toản, Bình Thạnh, TP.HCM. Spa & quầy nhận trả bé mở cửa 08:00–21:00 mỗi ngày; Khách sạn có nhân viên trông giữ thú cưng 24/7. Lumi Pet không phải phòng khám hay bệnh viện thú y.",
             "url": "https://lumipet.vn/",
             "telephone": "+84989979675",
-            "priceRange": "100.000₫ – 850.000₫",
+            "availableLanguage": ["Vietnamese", "English"],
+            "priceRange": "19.000₫ – 850.000₫",
             "image": [
               "https://lumipet.vn/images/vn-hero-spa.jpg",
               "https://lumipet.vn/lumi-brand-mark.svg"
@@ -96,7 +113,7 @@
                 "@type": "Offer",
                 "name": "Tắm vệ sinh mèo sấy tay 100%",
                 "priceSpecification": {"@type": "PriceSpecification", "minPrice": 160000, "maxPrice": 270000, "priceCurrency": "VND"},
-                "url": "https://lumipet.vn/spa-thu-cung-binh-thanh/"
+                "url": "https://lumipet.vn/tam-meo-binh-thanh/"
               },
               {
                 "@type": "Offer",
@@ -115,15 +132,33 @@
                 "name": "Khách sạn thú cưng Pet Hotel trông giữ 24/7",
                 "priceSpecification": {"@type": "PriceSpecification", "minPrice": 100000, "maxPrice": 250000, "priceCurrency": "VND"},
                 "url": "https://lumipet.vn/khach-san-thu-cung-binh-thanh/"
+              },
+              {
+                "@type": "Offer",
+                "name": "Khách sạn cho mèo phòng riêng tách biệt chó 24/7",
+                "priceSpecification": {"@type": "PriceSpecification", "minPrice": 100000, "maxPrice": 200000, "priceCurrency": "VND"},
+                "url": "https://lumipet.vn/khach-san-cho-meo-binh-thanh/"
+              },
+              {
+                "@type": "Offer",
+                "name": "Pet Shop thức ăn hạt, pate, sữa tắm & phụ kiện chó mèo",
+                "priceSpecification": {"@type": "PriceSpecification", "minPrice": 19000, "maxPrice": 240000, "priceCurrency": "VND"},
+                "url": "https://lumipet.vn/pet-shop-binh-thanh/"
               }
             ],
             "hasOfferCatalog": {
               "@type": "OfferCatalog",
               "name": "Dịch vụ Lumi Pet",
               "itemListElement": [
-                {"@type":"OfferCatalog","name":"Spa tắm vệ sinh chó mèo","url":"https://lumipet.vn/spa-thu-cung-binh-thanh/"},
+                {"@type":"OfferCatalog","name":"Spa tắm vệ sinh chó mèo Bình Thạnh","url":"https://lumipet.vn/spa-thu-cung-binh-thanh/"},
+                {"@type":"OfferCatalog","name":"Tắm mèo & cạo lông mèo Bình Thạnh","url":"https://lumipet.vn/tam-meo-binh-thanh/"},
                 {"@type":"OfferCatalog","name":"Grooming cắt tỉa & cạo lông chó mèo","url":"https://lumipet.vn/grooming-cho-meo-binh-thanh/"},
-                {"@type":"OfferCatalog","name":"Khách sạn thú cưng 24/7","url":"https://lumipet.vn/khach-san-thu-cung-binh-thanh/"}
+                {"@type":"OfferCatalog","name":"Khách sạn thú cưng Bình Thạnh 24/7","url":"https://lumipet.vn/khach-san-thu-cung-binh-thanh/"},
+                {"@type":"OfferCatalog","name":"Khách sạn cho mèo Bình Thạnh 24/7","url":"https://lumipet.vn/khach-san-cho-meo-binh-thanh/"},
+                {"@type":"OfferCatalog","name":"Gửi chó mèo Bình Thạnh 24/7","url":"https://lumipet.vn/gui-cho-meo-binh-thanh/"},
+                {"@type":"OfferCatalog","name":"Pet Shop Bình Thạnh (Thức ăn & Phụ kiện)","url":"https://lumipet.vn/pet-shop-binh-thanh/"},
+                {"@type":"OfferCatalog","name":"24/7 Pet Hotel Ho Chi Minh City (English)","url":"https://lumipet.vn/pet-hotel-saigon-ho-chi-minh/"},
+                {"@type":"OfferCatalog","name":"Pet Shop Ho Chi Minh City (English)","url":"https://lumipet.vn/pet-shop-ho-chi-minh/"}
               ]
             }
           }

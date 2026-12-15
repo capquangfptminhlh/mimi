@@ -621,7 +621,7 @@ export default function App() {
               ? 'Cuối tuần cao điểm (08:00 – 21:00) · Đặt lịch trước 1–2 tiếng để bé vào tắm ngay, không chờ'
               : 'Khung giờ cao điểm tan làm (đến 21:00) · Đặt trước để giữ bàn cho bé, không phải chờ')
             : isOpen
-              ? 'Đang mở cửa (08:00 – 21:00) · 4.9★ (181 đánh giá Google Maps) · 27 Võ Trường Toản, P. Gia Định'
+              ? 'Đang mở cửa (08:00 – 21:00) · 4.9★ (184 đánh giá Google Maps) · 27 Võ Trường Toản, P. Gia Định'
               : 'Ngoài giờ Spa (mở lại 08:00 sáng mai) · Khách sạn thú cưng vẫn trực trông bé 24/7';
         return (
           <div
