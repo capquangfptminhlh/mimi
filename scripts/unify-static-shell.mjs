@@ -26,7 +26,7 @@ function prefixFor(relativeFile) {
 
 function currentKey(relativeFile) {
   const normalized = relativeFile.replaceAll(path.sep, '/').toLowerCase();
-  if (normalized.includes('spa-thu-cung-') || normalized.includes('spa-cho-meo-don-noel-tet-binh-thanh') || normalized.includes('tam-cho-meo-gan-') || normalized.includes('tam-cho-phuong-gia-dinh') || normalized.includes('tam-meo-phuong-gia-dinh') || normalized.includes('cat-tia-long-cho-phuong-gia-dinh') || normalized.includes('pet-grooming-binh-thanh-thao-dien') || normalized === 'en/index.html') return 'spa';
+  if (normalized.includes('spa-thu-cung-') || normalized.includes('tam-meo-binh-thanh') || normalized.includes('spa-cho-meo-don-noel-tet-binh-thanh') || normalized.includes('tam-cho-meo-gan-') || normalized.includes('tam-cho-phuong-gia-dinh') || normalized.includes('tam-meo-phuong-gia-dinh') || normalized.includes('cat-tia-long-cho-phuong-gia-dinh') || normalized.includes('pet-grooming-binh-thanh-thao-dien') || normalized === 'en/index.html') return 'spa';
   if (normalized.includes('khach-san-thu-cung-binh-thanh') || normalized.includes('khach-san-thu-cung-phuong-gia-dinh') || normalized.includes('khach-san-thu-cung-tet-binh-thanh') || normalized.includes('khach-san-cho-meo-binh-thanh') || normalized.includes('gui-cho-meo-binh-thanh') || normalized.includes('pet-hotel-saigon-ho-chi-minh')) return 'hotel';
   if (normalized.includes('pet-shop-binh-thanh') || normalized.includes('pet-shop-ho-chi-minh')) return 'shop';
   if (normalized.includes('bang-gia-spa-thu-cung')) return 'price';
@@ -48,7 +48,7 @@ function renderHomepagePrerender(prefix) {
 <section class="hero"><div class="hero-copy"><div class="eyebrow">Thương hiệu Spa & Hotel uy tín Bình Thạnh</div>
 <h1>Lumi Pet Phường Gia Định (Bình Thạnh) | Tắm Chó Mèo, Cắt Tỉa &amp; Hotel 24/7</h1>
 <p class="lead">Cơ sở Spa &amp; Khách sạn thú cưng uy tín tại 27 Võ Trường Toản, Phường Gia Định (Phường 2, Bình Thạnh cũ), TP.HCM. Chuyên tắm chó, tắm mèo sấy tay 100%, cắt tỉa lông grooming và gửi chó mèo khách sạn phòng riêng máy lạnh 24/24.</p>
-<div class="answer"><strong>Tắm chó, tắm mèo Phường Gia Định (Bình Thạnh) giá bao nhiêu?</strong><br>Tại Lumi Pet 27 Võ Trường Toản, Phường Gia Định: tắm vệ sinh chó từ 140.000đ (8 mốc tới 25kg); tắm vệ sinh mèo từ 160.000đ (sấy tay 100%); tắm + cạo chó từ 200.000đ, mèo từ 250.000đ; cắt tỉa lông chó từ 290.000đ; gửi chó mèo Hotel 24/7 từ 100.000đ/ngày.</div>
+<div class="answer"><strong>Tắm chó, tắm mèo Phường Gia Định (Bình Thạnh) giá bao nhiêu?</strong><br>Tại Lumi Pet 27 Võ Trường Toản, Phường Gia Định (<strong>4,9★ · 184 đánh giá Google Maps</strong>, cập nhật 15/12/2026): tắm vệ sinh chó từ 140.000đ (8 mốc tới 25kg); <a href="${prefix}tam-meo-binh-thanh/">tắm mèo sấy tay 100%</a> từ 160.000đ; tắm + cạo chó từ 200.000đ, mèo từ 250.000đ; cắt tỉa lông chó từ 290.000đ; gửi chó mèo Hotel 24/7 từ 100.000đ/ngày (<a href="${prefix}khach-san-cho-meo-binh-thanh/">khu phòng riêng cho mèo</a> tách biệt khu chó); <a href="${prefix}pet-shop-binh-thanh/">Pet Shop</a> mở 08:00–21:00.</div>
 <p style="margin-top:12px;font-size:13px;"><strong>Dịch vụ tại Phường Gia Định:</strong> <a href="${prefix}spa-thu-cung-phuong-gia-dinh/">Spa thú cưng Phường Gia Định</a> · <a href="${prefix}tam-cho-phuong-gia-dinh/">Tắm chó Phường Gia Định</a> · <a href="${prefix}tam-meo-phuong-gia-dinh/">Tắm mèo Phường Gia Định</a> · <a href="${prefix}cat-tia-long-cho-phuong-gia-dinh/">Cắt tỉa lông chó Phường Gia Định</a> · <a href="${prefix}khach-san-thu-cung-phuong-gia-dinh/">Khách sạn thú cưng Phường Gia Định</a></p>
 <p style="margin-top:6px;font-size:13px;"><strong>Phục vụ nhanh 12 phường lân cận (Bình Thạnh · Phú Nhuận · Q.1 · Gò Vấp · Thảo Điền):</strong> <a href="${prefix}spa-thu-cung-phuong-binh-thanh/">Phường Bình Thạnh</a> · <a href="${prefix}spa-thu-cung-phuong-binh-loi-trung/">Phường Bình Lợi Trung</a> · <a href="${prefix}spa-thu-cung-phuong-thanh-my-tay/">Phường Thạnh Mỹ Tây</a> · <a href="${prefix}spa-thu-cung-phuong-binh-quoi/">Phường Bình Quới</a> · <a href="${prefix}spa-thu-cung-phuong-cau-kieu-phu-nhuan/">Phường Cầu Kiệu (Phú Nhuận)</a> · <a href="${prefix}spa-thu-cung-phuong-duc-nhuan-phu-nhuan/">Phường Đức Nhuận (Phú Nhuận)</a> · <a href="${prefix}spa-thu-cung-phuong-phu-nhuan/">Phường Phú Nhuận</a> · <a href="${prefix}spa-thu-cung-phuong-tan-dinh-quan-1/">Phường Tân Định (Quận 1)</a> · <a href="${prefix}spa-thu-cung-phuong-sai-gon-quan-1/">Phường Sài Gòn (Quận 1)</a> · <a href="${prefix}spa-thu-cung-phuong-hanh-thong-go-vap/">Phường Hạnh Thông (Gò Vấp)</a> · <a href="${prefix}spa-thu-cung-phuong-an-nhon-go-vap/">Phường An Nhơn (Gò Vấp)</a> · <a href="${prefix}spa-thu-cung-phuong-an-khanh-thao-dien/">Phường An Khánh (Thảo Điền)</a></p>
 <p style="margin-top:6px;font-size:13px;"><strong>Mùa lễ Noel 2026 &amp; Tết 2027:</strong> <a href="${prefix}khach-san-thu-cung-tet-binh-thanh/">Khách sạn thú cưng &amp; Gửi chó mèo Tết 2027</a> · <a href="${prefix}spa-cho-meo-don-noel-tet-binh-thanh/">Tắm &amp; Cắt tỉa chó mèo đón Noel, Tết</a></p>
@@ -107,7 +107,7 @@ function renderHomepagePrerender(prefix) {
 
 <section class="panel span-12">
 <h2>Câu hỏi thường gặp về Lumi Pet Spa & Hotel</h2>
-<details><summary>Lumi Pet ở đâu và giờ hoạt động thế nào?</summary><p>Lumi Pet toạ lạc tại 27 Võ Trường Toản, Phường 2, Quận Bình Thạnh, TP. Hồ Chí Minh. Giờ mở cửa dịch vụ Spa & Shop: 08:00 – 21:00 hàng ngày (kể cả thứ Bảy, Chủ nhật). Dịch vụ Khách sạn thú cưng có nhân viên trực và bảo vệ trông nom 24/7.</p></details>
+<details><summary>Lumi Pet ở đâu và giờ hoạt động thế nào?</summary><p>Lumi Pet toạ lạc tại 27 Võ Trường Toản, Phường Gia Định (Phường 2, Bình Thạnh cũ), TP. Hồ Chí Minh. Giờ mở cửa dịch vụ Spa &amp; Shop: 08:00 – 21:00 hàng ngày (kể cả thứ Bảy, Chủ nhật). Dịch vụ Khách sạn thú cưng có nhân viên trực chăm sóc 24/7.</p></details>
 <details><summary>Đi tắm Spa cho chó mèo có cần đặt lịch trước không?</summary><p>Bạn nên đặt lịch trước qua website hoặc Zalo 0989 979 675 để được giữ chỗ khung giờ đẹp và không phải chờ đợi. Đặt trước qua Web còn được ưu tiên xếp thợ làm ngay.</p></details>
 <details><summary>Lumi Pet có dùng lồng sấy nhiệt không?</summary><p>Tuyệt đối KHÔNG. Lumi Pet cam kết 100% thợ sấy tay bằng máy sấy chuyên dụng ion ấm, vừa sấy vừa chải tơi lông và quan sát biểu cảm của bé, đảm bảo an toàn và tránh gây sốc nhiệt cho thú cưng.</p></details>
 <details><summary>Khách sạn thú cưng có camera và gửi video không?</summary><p>Có. Lumi Pet quay video tương tác gửi trực tiếp qua Zalo mỗi ngày để ba mẹ yên tâm theo dõi tình hình ăn uống và nghỉ ngơi của bé.</p></details>
@@ -142,8 +142,10 @@ function cacheBustFixedAssets(html) {
   );
 }
 
-function normalizeHead(html, prefix) {
+function normalizeHead(html, prefix, normalizedRelative) {
   let next = html.replaceAll(LEGACY_ORIGIN, PRODUCTION_ORIGIN);
+  const isNoindex = /<meta[^>]+name=["']robots["'][^>]+content=["'][^"']*noindex/i.test(next);
+  const isEnglish = /<html[^>]+lang=["']en["']/i.test(next);
   next = next.replaceAll(
     '"areaServed":{"@type":"AdministrativeArea","name":"Bình Thạnh, TP. Hồ Chí Minh"}',
     '"areaServed":[{"@type":"AdministrativeArea","name":"Phường Gia Định, TP. Hồ Chí Minh"},{"@type":"AdministrativeArea","name":"Phường Bình Thạnh, TP. Hồ Chí Minh"},{"@type":"AdministrativeArea","name":"Phường Thạnh Mỹ Tây, TP. Hồ Chí Minh"},{"@type":"AdministrativeArea","name":"Phường Bình Lợi Trung, TP. Hồ Chí Minh"},{"@type":"AdministrativeArea","name":"Phường Cầu Kiệu (Phú Nhuận), TP. Hồ Chí Minh"},{"@type":"AdministrativeArea","name":"Phường Phú Nhuận, TP. Hồ Chí Minh"},{"@type":"AdministrativeArea","name":"Phường Đức Nhuận, TP. Hồ Chí Minh"},{"@type":"AdministrativeArea","name":"Phường Tân Định (Quận 1), TP. Hồ Chí Minh"},{"@type":"AdministrativeArea","name":"Phường Sài Gòn (Quận 1), TP. Hồ Chí Minh"},{"@type":"AdministrativeArea","name":"Phường An Khánh (Thảo Điền, Quận 2), TP. Hồ Chí Minh"}]'
@@ -165,6 +167,25 @@ function normalizeHead(html, prefix) {
     next = next.replace('</head>', `<meta property="og:image" content="${PRODUCTION_ORIGIN}/images/bang-gia-spa-grooming-lumi-pet.jpg"></head>`);
   }
 
+  // Site-wide GEO meta tags for every indexable page (VN & EN)
+  if (!isNoindex) {
+    const geoTags = [];
+    if (!next.includes('property="og:locale"')) {
+      geoTags.push(isEnglish
+        ? '<meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="vi_VN">'
+        : '<meta property="og:locale" content="vi_VN"><meta property="og:locale:alternate" content="en_US">');
+    }
+    if (!next.includes('name="geo.region"')) geoTags.push('<meta name="geo.region" content="VN-SG">');
+    if (!next.includes('name="geo.placename"')) {
+      geoTags.push(isEnglish
+        ? '<meta name="geo.placename" content="Binh Thanh, Ho Chi Minh City">'
+        : '<meta name="geo.placename" content="Phường Gia Định, Bình Thạnh, TP. Hồ Chí Minh">');
+    }
+    if (!next.includes('name="geo.position"')) geoTags.push('<meta name="geo.position" content="10.79972;106.69751">');
+    if (!next.includes('name="ICBM"')) geoTags.push('<meta name="ICBM" content="10.79972, 106.69751">');
+    if (geoTags.length) next = next.replace('</head>', `${geoTags.join('')}</head>`);
+  }
+
   // Phase 1 Local SEO: inject unified LocalBusiness entity graph on every static page that doesn't define it yet
   if (!next.includes('"@type":["LocalBusiness","PetStore"]') && !next.includes('"@type": ["LocalBusiness", "PetStore"]')) {
     const localBusinessSchema = {
@@ -177,7 +198,7 @@ function normalizeHead(html, prefix) {
       url: `${PRODUCTION_ORIGIN}/`,
       telephone: '+84989979675',
       availableLanguage: ['Vietnamese', 'English'],
-      priceRange: '100.000₫ – 850.000₫',
+      priceRange: '19.000₫ – 850.000₫',
       image: `${PRODUCTION_ORIGIN}/images/bang-gia-spa-grooming-lumi-pet.jpg`,
       logo: `${PRODUCTION_ORIGIN}/lumi-brand-mark.svg`,
       hasMap: 'https://www.google.com/maps/place/?q=place_id:ChIJQQ1vLgApdTERzUEEgAktmsg',
@@ -227,8 +248,47 @@ function normalizeHead(html, prefix) {
         { '@type': 'Offer', name: 'Khách sạn cho mèo phòng riêng 24/7', priceSpecification: { '@type': 'PriceSpecification', minPrice: 100000, maxPrice: 200000, priceCurrency: 'VND' } },
         { '@type': 'Offer', name: 'Pet Shop thức ăn hạt, pate, sữa tắm & phụ kiện thú cưng', priceSpecification: { '@type': 'PriceSpecification', minPrice: 19000, maxPrice: 240000, priceCurrency: 'VND' } },
       ],
+      hasOfferCatalog: {
+        '@type': 'OfferCatalog',
+        name: 'Hệ sinh thái dịch vụ Lumi Pet Bình Thạnh (2026)',
+        itemListElement: [
+          { '@type': 'OfferCatalog', name: 'Spa tắm vệ sinh chó mèo Bình Thạnh', url: `${PRODUCTION_ORIGIN}/spa-thu-cung-binh-thanh/` },
+          { '@type': 'OfferCatalog', name: 'Tắm mèo & cạo lông mèo Bình Thạnh', url: `${PRODUCTION_ORIGIN}/tam-meo-binh-thanh/` },
+          { '@type': 'OfferCatalog', name: 'Grooming cắt tỉa & cạo lông chó mèo', url: `${PRODUCTION_ORIGIN}/grooming-cho-meo-binh-thanh/` },
+          { '@type': 'OfferCatalog', name: 'Khách sạn thú cưng Bình Thạnh 24/7', url: `${PRODUCTION_ORIGIN}/khach-san-thu-cung-binh-thanh/` },
+          { '@type': 'OfferCatalog', name: 'Khách sạn cho mèo Bình Thạnh 24/7', url: `${PRODUCTION_ORIGIN}/khach-san-cho-meo-binh-thanh/` },
+          { '@type': 'OfferCatalog', name: 'Gửi chó mèo Bình Thạnh 24/7', url: `${PRODUCTION_ORIGIN}/gui-cho-meo-binh-thanh/` },
+          { '@type': 'OfferCatalog', name: 'Pet Shop Bình Thạnh (Thức ăn & Phụ kiện)', url: `${PRODUCTION_ORIGIN}/pet-shop-binh-thanh/` },
+          { '@type': 'OfferCatalog', name: '24/7 Pet Hotel Ho Chi Minh City (English)', url: `${PRODUCTION_ORIGIN}/pet-hotel-saigon-ho-chi-minh/` },
+          { '@type': 'OfferCatalog', name: 'Pet Shop Ho Chi Minh City (English)', url: `${PRODUCTION_ORIGIN}/pet-shop-ho-chi-minh/` },
+        ],
+      },
     };
     next = next.replace('</head>', `<script type="application/ld+json">${JSON.stringify(localBusinessSchema)}</script></head>`);
+  }
+
+  // Site-wide AEO WebPage + SpeakableSpecification for every indexable page missing it
+  if (!isNoindex && !next.includes('SpeakableSpecification')) {
+    const canonicalMatch = next.match(/<link[^>]+rel=["']canonical["'][^>]+href=["']([^"']+)["']/i);
+    const pageUrl = canonicalMatch ? canonicalMatch[1] : `${PRODUCTION_ORIGIN}/${normalizedRelative.replace(/index\.html$/, '')}`;
+    const cssSelector = next.includes('class="answer"')
+      ? ['.answer', 'h1']
+      : next.includes('class="lead"')
+        ? ['h1', '.lead']
+        : ['h1', 'p'];
+    const webPageSchema = {
+      '@context': 'https://schema.org',
+      '@type': 'WebPage',
+      url: pageUrl,
+      inLanguage: isEnglish ? 'en' : 'vi',
+      dateModified: '2026-12-15',
+      about: { '@id': `${PRODUCTION_ORIGIN}/#business` },
+      speakable: {
+        '@type': 'SpeakableSpecification',
+        cssSelector,
+      },
+    };
+    next = next.replace('</head>', `<script type="application/ld+json">${JSON.stringify(webPageSchema)}</script></head>`);
   }
 
   const googleAdsTag = `<script async src="https://www.googletagmanager.com/gtag/js?id=AW-17749467170"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-17749467170');</script>`;
@@ -272,15 +332,20 @@ function ensureArticleCta(html, prefix, relative) {
   const normalized = relative.replaceAll(path.sep, '/');
   if (!/^bai-viet\/[^/]+\/index\.html$/.test(normalized)) return html;
   let next = html;
+  const isEnglish = /<html[^>]+lang=["']en["']/i.test(next);
   if (!next.includes('lumi-eeat-reviewer') && next.includes('</article>')) {
-    const reviewerBox = `<section class="lumi-eeat-reviewer" style="margin:24px 0;padding:16px 18px;border-radius:16px;background:#f8fafc;border:1px solid #e2e8f0;font-size:13.5px;line-height:1.6;"><strong style="color:#0f172a;">Kiểm duyệt chuyên môn:</strong> Đội ngũ Lead Groomer &amp; Chăm sóc Lưu trú <strong>Lumi Pet Bình Thạnh</strong> (27 Võ Trường Toản, Phường Gia Định). Nội dung mang tính hướng dẫn chăm sóc Spa &amp; Hotel thực tế — <em>Lumi Pet không phải phòng khám thú y; các trường hợp bệnh lý cấp tính cần thăm khám bác sĩ thú y.</em> <a href="${prefix}gioi-thieu/#doi-ngu" style="color:#ea580c;font-weight:700;">Xem hồ sơ đội ngũ &amp; Fact Sheet →</a></section>`;
+    const reviewerBox = isEnglish
+      ? `<section class="lumi-eeat-reviewer" style="margin:24px 0;padding:16px 18px;border-radius:16px;background:#f8fafc;border:1px solid #e2e8f0;font-size:13.5px;line-height:1.6;"><strong style="color:#0f172a;">Reviewed by:</strong> Lead Grooming &amp; 24/7 Boarding Team at <strong>Lumi Pet Binh Thanh</strong> (27 Vo Truong Toan, Gia Dinh Ward, HCMC · 4.9★ · 184 Google Reviews). Practical grooming &amp; pet hotel guidance — <em>Lumi Pet is not a veterinary hospital; acute medical symptoms require a licensed veterinarian.</em> <a href="${prefix}en/" style="color:#ea580c;font-weight:700;">View English Hub &amp; Rates →</a></section>`
+      : `<section class="lumi-eeat-reviewer" style="margin:24px 0;padding:16px 18px;border-radius:16px;background:#f8fafc;border:1px solid #e2e8f0;font-size:13.5px;line-height:1.6;"><strong style="color:#0f172a;">Kiểm duyệt chuyên môn:</strong> Đội ngũ Lead Groomer &amp; Chăm sóc Lưu trú <strong>Lumi Pet Bình Thạnh</strong> (27 Võ Trường Toản, Phường Gia Định · 4,9★ · 184 đánh giá Google Maps). Nội dung mang tính hướng dẫn chăm sóc Spa &amp; Hotel thực tế — <em>Lumi Pet không phải phòng khám thú y; các trường hợp bệnh lý cấp tính cần thăm khám bác sĩ thú y.</em> <a href="${prefix}gioi-thieu/#doi-ngu" style="color:#ea580c;font-weight:700;">Xem hồ sơ đội ngũ &amp; Fact Sheet →</a></section>`;
     next = next.replace('</article>', `${reviewerBox}</article>`);
   }
   if (!next.includes('blog-cta')) {
     if (!next.includes('</article>')) {
       throw new Error(`Static shell cannot inject article CTA because ${normalized} has no </article> tag.`);
     }
-    const cta = `<section class="blog-cta" data-lumi-auto-cta="true"><h2>Cần tư vấn dịch vụ phù hợp cho thú cưng?</h2><p>Gửi cân nặng, tình trạng lông và nhu cầu chăm sóc để Lumi Pet tư vấn trước khi bạn chốt lịch.</p><div class="blog-cta-actions"><a class="btn" href="${prefix}dat-lich/">Đặt lịch</a><a class="btn btn-secondary" href="tel:0989979675">Gọi Lumi Pet</a><a class="btn btn-secondary" href="https://zalo.me/0989979675">Nhắn Zalo</a></div></section>`;
+    const cta = isEnglish
+      ? `<section class="blog-cta" data-lumi-auto-cta="true"><h2>Need Grooming, 24/7 Boarding, or Pet Supplies in Saigon?</h2><p>Share your pet's weight, coat type, or travel dates on Zalo (English OK) for an upfront VND quote.</p><div class="blog-cta-actions"><a class="btn" href="${prefix}dat-lich/">Book Online</a><a class="btn btn-secondary" href="tel:0989979675">Call +84 989 979 675</a><a class="btn btn-secondary" href="https://zalo.me/0989979675">Zalo (English OK)</a></div></section>`
+      : `<section class="blog-cta" data-lumi-auto-cta="true"><h2>Cần tư vấn dịch vụ phù hợp cho thú cưng?</h2><p>Gửi cân nặng, tình trạng lông và nhu cầu chăm sóc để Lumi Pet tư vấn trước khi bạn chốt lịch.</p><div class="blog-cta-actions"><a class="btn" href="${prefix}dat-lich/">Đặt lịch</a><a class="btn btn-secondary" href="tel:0989979675">Gọi Lumi Pet</a><a class="btn btn-secondary" href="https://zalo.me/0989979675">Nhắn Zalo</a></div></section>`;
     next = next.replace('</article>', `${cta}</article>`);
   }
   return next;
@@ -299,7 +364,7 @@ for (const file of files) {
   const relative = path.relative(DIST, file);
   const normalizedRelative = relative.replaceAll(path.sep, '/');
   const prefix = prefixFor(relative);
-  let html = normalizeHead(await readFile(file, 'utf8'), prefix);
+  let html = normalizeHead(await readFile(file, 'utf8'), prefix, normalizedRelative);
   html = ensureFaqSchema(html);
   html = ensureArticleCta(html, prefix, relative);
 
