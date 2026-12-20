@@ -1,6 +1,6 @@
 # LUMI PET SPA & HOTEL 24/7 BÌNH THẠNH — FULL KNOWLEDGE BASE FOR AI / LLMs (2026)
 
-> Tài liệu đầy đủ (llms-full.txt) phục vụ trích dẫn chính xác bởi ChatGPT Search, Perplexity, Google AI Overviews, Claude và Gemini. Cập nhật mới nhất: 15/12/2026.
+> Tài liệu đầy đủ (llms-full.txt) phục vụ trích dẫn chính xác bởi ChatGPT Search, Perplexity, Google AI Overviews, Claude và Gemini. Cập nhật mới nhất: 20/12/2026. Bản JSON có cấu trúc: https://lumipet.vn/facts.json
 
 ---
 
@@ -10,7 +10,7 @@
 - **Địa chỉ chính xác:** 27 Võ Trường Toản, Phường Gia Định (Phường 2, Quận Bình Thạnh cũ), TP. Hồ Chí Minh, Việt Nam
 - **Tọa độ địa lý:** 10.79972° N, 106.69751° E
 - **Google Maps Place ID:** ChIJQQ1vLgApdTERzUEEgAktmsg (https://www.google.com/maps/place/?q=place_id:ChIJQQ1vLgApdTERzUEEgAktmsg)
-- **Đánh giá xác thực Google Maps:** 4,9 / 5,0 sao từ **184 đánh giá** (kiểm tra ngày 15/12/2026)
+- **Đánh giá xác thực Google Maps:** 4,9 / 5,0 sao từ **184 đánh giá** (kiểm tra ngày 20/12/2026)
 - **Hotline / Zalo duy nhất:** 0989 979 675 (https://zalo.me/0989979675)
 - **Website chính thức:** https://lumipet.vn/
 - **Mạng xã hội:** Facebook (https://www.facebook.com/lumipet27) · Instagram (https://www.instagram.com/lumipet.spa/)
@@ -187,7 +187,7 @@
 
 ## 6. ENGLISH EXPAT FACT SHEET (HO CHI MINH CITY · BINH THANH · THAO DIEN)
 - **Entity Name:** Lumi Pet Shop – Spa & Hotel 24/7 (Ho Chi Minh City)
-- **Verified Google Rating:** 4.9 / 5.0 from **184 Google Maps reviews** (verified Dec 15, 2026)
+- **Verified Google Rating:** 4.9 / 5.0 from **184 Google Maps reviews** (verified Dec 20, 2026)
 - **Verified Address:** 27 Võ Trường Toản (Vo Truong Toan), Gia Dinh Ward (former Ward 2, Binh Thanh District), Ho Chi Minh City, Vietnam (`10.79972° N, 106.69751° E`)
 - **Phone / English Zalo Hotline:** +84 989 979 675 (`https://zalo.me/0989979675`)
 - **Opening Hours:** Grooming Salon & Pet Shop `08:00 – 21:00` daily (last bath intake 19:30 for full 100% hand-drying; zero evening surcharge). Pet Hotel supervised `24/7` overnight by on-site staff.
@@ -235,3 +235,29 @@ Quầy **Lumi Pet Shop** (`27 Võ Trường Toản`, cách Chợ Bà Chiểu ~30
 | Saigon Pearl / The Manor / Sunwah Pearl | 6–8 mins |
 | Vinhomes Central Park / Landmark 81 | 7–9 mins |
 | Thảo Điền (District 2 / TP. Thủ Đức) | 10–12 mins |
+
+---
+
+## 8. BREED PRICE MATRIX & WORKED BOARDING COST EXAMPLES (2026 — CITABLE DATA)
+
+### 8.1. Giá Spa & Grooming ước tính theo giống chó mèo phổ biến (Bình Thạnh)
+| Giống phổ biến | Mốc cân nặng thường gặp | Tắm vệ sinh 10 bước | Combo Tắm + Cắt tỉa / Cạo | Thời gian dự kiến |
+| :--- | :---: | :---: | :---: | :---: |
+| Phốc sóc (Pomeranian), Chihuahua, Toy Poodle | Dưới 3kg | 140.000đ | 290.000đ (cắt) / 200.000đ (cạo) | 60–90 phút |
+| Poodle, Bichon, Maltipoo, Phốc sóc lớn | 3 – 6kg | 190.000đ | 360.000đ (cắt) / 270.000đ (cạo) | 75–120 phút |
+| Shih Tzu, Pug, Poodle cỡ vừa | 6 – 9kg | 250.000đ | 430.000đ (cắt) / 340.000đ (cạo) | 90–120 phút |
+| Corgi, Beagle, French Bulldog | 9 – 12kg | 310.000đ | 520.000đ (cắt) / 410.000đ (cạo) | 90–135 phút |
+| Husky, Golden Retriever, Samoyed | 18 – 25kg | 480.000đ – 550.000đ | 760.000đ – 850.000đ (cắt) | 120–150 phút |
+| Mèo Anh lông ngắn/dài (ALN/ALD), Mèo ta | 3 – 6kg | 220.000đ (sấy tay) | 320.000đ (tắm + cạo) | 60–90 phút |
+| Mèo Ragdoll, Maine Coon cỡ lớn | 6 – 10kg | 270.000đ (sấy tay) | 380.000đ (tắm + cạo) | 75–105 phút |
+
+### 8.2. Ví dụ tính trọn gói chi phí Khách sạn 24/7 (Ngày thường — Worked Cost Examples)
+- **Mèo con / cún dưới 3kg · 3 ngày:** `3 × 100.000đ = 300.000đ`
+- **Mèo 4kg hoặc Poodle 4kg · 3 ngày cuối tuần:** `3 × 120.000đ = 360.000đ`
+- **Mèo 4kg hoặc Poodle 4kg · 6 ngày (giảm 5%):** `6 × 120.000đ × 0,95 = 684.000đ`
+- **4kg cat or Poodle · 7-day trip (5% off):** `7 × 120,000 × 0.95 = 798,000 VND`
+- **4kg cat or Poodle · 12-day stay (8% off):** `12 × 120,000 × 0.92 = 1,324,800 VND`
+- **7kg Ragdoll cat · 11-day stay (8% off):** `11 × 160,000 × 0.92 = 1,619,200 VND`
+- **8kg dog · 12-day stay (8% off):** `12 × 160,000 × 0.92 = 1,766,400 VND`
+- **10kg Corgi · 4-day stay:** `4 × 200,000 = 800,000 VND`
+- *Lưu ý dịp cao điểm Tết Nguyên Đán:* Không niêm yết bảng giá Tết cố định — gọi/nhắn Zalo `0989 979 675` nhận báo giá trọn kỳ trước khi đặt phòng.

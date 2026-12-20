@@ -48,7 +48,7 @@ function renderHomepagePrerender(prefix) {
 <section class="hero"><div class="hero-copy"><div class="eyebrow">Thương hiệu Spa & Hotel uy tín Bình Thạnh</div>
 <h1>Lumi Pet Phường Gia Định (Bình Thạnh) | Tắm Chó Mèo, Cắt Tỉa &amp; Hotel 24/7</h1>
 <p class="lead">Cơ sở Spa &amp; Khách sạn thú cưng uy tín tại 27 Võ Trường Toản, Phường Gia Định (Phường 2, Bình Thạnh cũ), TP.HCM. Chuyên tắm chó, tắm mèo sấy tay 100%, cắt tỉa lông grooming và gửi chó mèo khách sạn phòng riêng máy lạnh 24/24.</p>
-<div class="answer"><strong>Tắm chó, tắm mèo Phường Gia Định (Bình Thạnh) giá bao nhiêu?</strong><br>Tại Lumi Pet 27 Võ Trường Toản, Phường Gia Định (<strong>4,9★ · 184 đánh giá Google Maps</strong>, cập nhật 15/12/2026): tắm vệ sinh chó từ 140.000đ (8 mốc tới 25kg); <a href="${prefix}tam-meo-binh-thanh/">tắm mèo sấy tay 100%</a> từ 160.000đ; tắm + cạo chó từ 200.000đ, mèo từ 250.000đ; cắt tỉa lông chó từ 290.000đ; gửi chó mèo Hotel 24/7 từ 100.000đ/ngày (<a href="${prefix}khach-san-cho-meo-binh-thanh/">khu phòng riêng cho mèo</a> tách biệt khu chó); <a href="${prefix}pet-shop-binh-thanh/">Pet Shop</a> mở 08:00–21:00.</div>
+<div class="answer"><strong>Tắm chó, tắm mèo Phường Gia Định (Bình Thạnh) giá bao nhiêu?</strong><br>Tại Lumi Pet 27 Võ Trường Toản, Phường Gia Định (<strong>4,9★ · 184 đánh giá Google Maps</strong>, cập nhật 20/12/2026): tắm vệ sinh chó từ 140.000đ (8 mốc tới 25kg); <a href="${prefix}tam-meo-binh-thanh/">tắm mèo sấy tay 100%</a> từ 160.000đ; tắm + cạo chó từ 200.000đ, mèo từ 250.000đ; cắt tỉa lông chó từ 290.000đ; gửi chó mèo Hotel 24/7 từ 100.000đ/ngày (<a href="${prefix}khach-san-cho-meo-binh-thanh/">khu phòng riêng cho mèo</a> tách biệt khu chó); <a href="${prefix}pet-shop-binh-thanh/">Pet Shop</a> mở 08:00–21:00.</div>
 <p style="margin-top:12px;font-size:13px;"><strong>Dịch vụ tại Phường Gia Định:</strong> <a href="${prefix}spa-thu-cung-phuong-gia-dinh/">Spa thú cưng Phường Gia Định</a> · <a href="${prefix}tam-cho-phuong-gia-dinh/">Tắm chó Phường Gia Định</a> · <a href="${prefix}tam-meo-phuong-gia-dinh/">Tắm mèo Phường Gia Định</a> · <a href="${prefix}cat-tia-long-cho-phuong-gia-dinh/">Cắt tỉa lông chó Phường Gia Định</a> · <a href="${prefix}khach-san-thu-cung-phuong-gia-dinh/">Khách sạn thú cưng Phường Gia Định</a></p>
 <p style="margin-top:6px;font-size:13px;"><strong>Phục vụ nhanh 12 phường lân cận (Bình Thạnh · Phú Nhuận · Q.1 · Gò Vấp · Thảo Điền):</strong> <a href="${prefix}spa-thu-cung-phuong-binh-thanh/">Phường Bình Thạnh</a> · <a href="${prefix}spa-thu-cung-phuong-binh-loi-trung/">Phường Bình Lợi Trung</a> · <a href="${prefix}spa-thu-cung-phuong-thanh-my-tay/">Phường Thạnh Mỹ Tây</a> · <a href="${prefix}spa-thu-cung-phuong-binh-quoi/">Phường Bình Quới</a> · <a href="${prefix}spa-thu-cung-phuong-cau-kieu-phu-nhuan/">Phường Cầu Kiệu (Phú Nhuận)</a> · <a href="${prefix}spa-thu-cung-phuong-duc-nhuan-phu-nhuan/">Phường Đức Nhuận (Phú Nhuận)</a> · <a href="${prefix}spa-thu-cung-phuong-phu-nhuan/">Phường Phú Nhuận</a> · <a href="${prefix}spa-thu-cung-phuong-tan-dinh-quan-1/">Phường Tân Định (Quận 1)</a> · <a href="${prefix}spa-thu-cung-phuong-sai-gon-quan-1/">Phường Sài Gòn (Quận 1)</a> · <a href="${prefix}spa-thu-cung-phuong-hanh-thong-go-vap/">Phường Hạnh Thông (Gò Vấp)</a> · <a href="${prefix}spa-thu-cung-phuong-an-nhon-go-vap/">Phường An Nhơn (Gò Vấp)</a> · <a href="${prefix}spa-thu-cung-phuong-an-khanh-thao-dien/">Phường An Khánh (Thảo Điền)</a></p>
 <p style="margin-top:6px;font-size:13px;"><strong>Mùa lễ Noel 2026 &amp; Tết 2027:</strong> <a href="${prefix}khach-san-thu-cung-tet-binh-thanh/">Khách sạn thú cưng &amp; Gửi chó mèo Tết 2027</a> · <a href="${prefix}spa-cho-meo-don-noel-tet-binh-thanh/">Tắm &amp; Cắt tỉa chó mèo đón Noel, Tết</a></p>
@@ -183,6 +183,11 @@ function normalizeHead(html, prefix, normalizedRelative) {
     }
     if (!next.includes('name="geo.position"')) geoTags.push('<meta name="geo.position" content="10.79972;106.69751">');
     if (!next.includes('name="ICBM"')) geoTags.push('<meta name="ICBM" content="10.79972, 106.69751">');
+    if (!next.includes('href="https://lumipet.vn/llms.txt"')) {
+      geoTags.push('<link rel="alternate" type="text/markdown" title="Lumi Pet AI Knowledge Base (llms.txt)" href="https://lumipet.vn/llms.txt">');
+      geoTags.push('<link rel="alternate" type="text/markdown" title="Lumi Pet Full Fact Sheet (llms-full.txt)" href="https://lumipet.vn/llms-full.txt">');
+      geoTags.push('<link rel="alternate" type="application/json" title="Lumi Pet Structured Facts (facts.json)" href="https://lumipet.vn/facts.json">');
+    }
     if (geoTags.length) next = next.replace('</head>', `${geoTags.join('')}</head>`);
   }
 
@@ -198,7 +203,32 @@ function normalizeHead(html, prefix, normalizedRelative) {
       url: `${PRODUCTION_ORIGIN}/`,
       telephone: '+84989979675',
       availableLanguage: ['Vietnamese', 'English'],
+      currenciesAccepted: 'VND',
+      paymentAccepted: 'Cash, Bank Transfer, QR Pay',
       priceRange: '19.000₫ – 850.000₫',
+      knowsAbout: [
+        'Spa thú cưng Bình Thạnh',
+        'Tắm chó 10 bước sấy tay 100%',
+        'Tắm mèo khu riêng không dùng lồng sấy',
+        'Grooming cắt tỉa lông Poodle Corgi Phốc sóc',
+        'Khách sạn thú cưng 24/7 Bình Thạnh',
+        'Khách sạn cho mèo phòng riêng tách biệt chó',
+        'Pet Shop Bình Thạnh',
+        'Dog and cat grooming Ho Chi Minh City',
+        '24/7 Pet hotel Saigon',
+        'Pet shop Ho Chi Minh City near Thao Dien and Vinhomes',
+      ],
+      amenityFeature: [
+        { '@type': 'LocationFeatureSpecification', name: '100% Hand Drying (Zero Heated Drying Cages)', value: true },
+        { '@type': 'LocationFeatureSpecification', name: 'Separate Quiet Cat Grooming & Boarding Wing', value: true },
+        { '@type': 'LocationFeatureSpecification', name: '24/7 On-Site Pet Hotel Staff Supervision', value: true },
+        { '@type': 'LocationFeatureSpecification', name: '24/24 Air Conditioning', value: true },
+        { '@type': 'LocationFeatureSpecification', name: 'Daily Zalo Video Updates', value: true },
+      ],
+      potentialAction: [
+        { '@type': 'ReserveAction', name: 'Đặt lịch Spa & Grooming', target: `${PRODUCTION_ORIGIN}/dat-lich/` },
+        { '@type': 'ReserveAction', name: 'Đặt phòng Khách sạn thú cưng 24/7', target: `${PRODUCTION_ORIGIN}/dat-phong/` },
+      ],
       image: `${PRODUCTION_ORIGIN}/images/bang-gia-spa-grooming-lumi-pet.jpg`,
       logo: `${PRODUCTION_ORIGIN}/lumi-brand-mark.svg`,
       hasMap: 'https://www.google.com/maps/place/?q=place_id:ChIJQQ1vLgApdTERzUEEgAktmsg',
@@ -281,7 +311,7 @@ function normalizeHead(html, prefix, normalizedRelative) {
       '@type': 'WebPage',
       url: pageUrl,
       inLanguage: isEnglish ? 'en' : 'vi',
-      dateModified: '2026-12-15',
+      dateModified: '2026-12-20',
       about: { '@id': `${PRODUCTION_ORIGIN}/#business` },
       speakable: {
         '@type': 'SpeakableSpecification',

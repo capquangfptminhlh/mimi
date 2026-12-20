@@ -1,0 +1,134 @@
+{
+  "@context": "https://schema.org",
+  "schemaVersion": "2026.12.20",
+  "updatedAt": "2026-12-20",
+  "source": "https://lumipet.vn/",
+  "aiFeeds": {
+    "llmsTxt": "https://lumipet.vn/llms.txt",
+    "llmsFullTxt": "https://lumipet.vn/llms-full.txt",
+    "factsJson": "https://lumipet.vn/facts.json",
+    "sitemapXml": "https://lumipet.vn/sitemap.xml"
+  },
+  "entity": {
+    "@id": "https://lumipet.vn/#business",
+    "@type": ["LocalBusiness", "PetStore"],
+    "name": "Lumi Pet Shop – Spa & Hotel 24/7 Thú Cưng Bình Thạnh",
+    "alternateNames": ["Lumi Pet", "Lumi Pet Bình Thạnh", "Lumi Pet Ho Chi Minh City"],
+    "address": {
+      "streetAddress": "27 Võ Trường Toản (27 Vo Truong Toan), Phường Gia Định (former Ward 2, Binh Thanh District)",
+      "ward": "Phường Gia Định",
+      "formerDistrict": "Quận Bình Thạnh",
+      "city": "Ho Chi Minh City",
+      "country": "VN",
+      "postalCode": "700000"
+    },
+    "geo": { "latitude": 10.79972, "longitude": 106.69751 },
+    "googleMapsPlaceId": "ChIJQQ1vLgApdTERzUEEgAktmsg",
+    "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJQQ1vLgApdTERzUEEgAktmsg",
+    "verifiedGoogleRating": {
+      "ratingValue": 4.9,
+      "reviewCount": 184,
+      "verifiedDate": "2026-12-20"
+    },
+    "phone": "+84989979675",
+    "zalo": "https://zalo.me/0989979675",
+    "facebook": "https://www.facebook.com/lumipet27",
+    "instagram": "https://www.instagram.com/lumipet.spa/",
+    "languages": ["Vietnamese", "English"],
+    "hours": {
+      "spaGroomingPetShop": "08:00 – 21:00 daily (including Saturday & Sunday; last bath intake 19:30 for 100% hand drying; zero evening surcharge)",
+      "petHotelSupervision": "24/7 on-site staff monitoring and 24/24 air conditioning"
+    },
+    "nonVetBoundary": {
+      "isVeterinaryClinic": false,
+      "statementVi": "Lumi Pet là trung tâm Spa, Grooming, Khách sạn thú cưng 24/7 và Pet Shop — KHÔNG phải phòng khám hay bệnh viện thú y. Không khám bệnh nội khoa, không tiêm phòng vắc-xin, không kê đơn thuốc và không phẫu thuật.",
+      "statementEn": "Lumi Pet is a dedicated Pet Grooming Salon, 24/7 Pet Hotel, and Pet Shop — NOT a veterinary clinic or hospital. No medical diagnostics, vaccinations, prescriptions, or surgery are performed."
+    }
+  },
+  "coreStandards": [
+    "100% technician hand drying using low-noise warm ion dryers — zero heated drying cages",
+    "10-step dog & cat spa bath including nails, ear cleaning, sanitary trim & gland expression at 0 VND extra",
+    "Separate quiet cat grooming and cat boarding wing isolated from barking dogs",
+    "24/7 on-site hotel staff, 24/24 air conditioning, daily room sanitization & daily Zalo video updates",
+    "Transparent fixed VND pricing by weight — same shelf & service prices for Vietnamese locals and expats"
+  ],
+  "pricing2026Vnd": {
+    "dogSpaAndGrooming": [
+      { "weight": "<3kg", "bath10Step": 140000, "bathAndShave": 200000, "bathAndScissorStyling": 290000 },
+      { "weight": "3-6kg", "bath10Step": 190000, "bathAndShave": 270000, "bathAndScissorStyling": 360000 },
+      { "weight": "6-9kg", "bath10Step": 250000, "bathAndShave": 340000, "bathAndScissorStyling": 430000 },
+      { "weight": "9-12kg", "bath10Step": 310000, "bathAndShave": 410000, "bathAndScissorStyling": 520000 },
+      { "weight": "12-15kg", "bath10Step": 370000, "bathAndShave": 480000, "bathAndScissorStyling": 600000 },
+      { "weight": "15-18kg", "bath10Step": 430000, "bathAndShave": 550000, "bathAndScissorStyling": 680000 },
+      { "weight": "18-20kg", "bath10Step": 480000, "bathAndShave": 620000, "bathAndScissorStyling": 760000 },
+      { "weight": "20-25kg", "bath10Step": 550000, "bathAndShave": 700000, "bathAndScissorStyling": 850000 }
+    ],
+    "catSpaAndGrooming": [
+      { "weight": "<3kg", "bathHandDried": 160000, "bathAndShave": 250000 },
+      { "weight": "3-6kg", "bathHandDried": 220000, "bathAndShave": 320000 },
+      { "weight": "6-10kg", "bathHandDried": 270000, "bathAndShave": 380000 }
+    ],
+    "petHotelRegularDayPerDay": [
+      { "weight": "<3kg", "pricePerDay": 100000 },
+      { "weight": "3-6kg", "pricePerDay": 120000 },
+      { "weight": "6-9kg", "pricePerDay": 160000 },
+      { "weight": "9-12kg", "pricePerDay": 200000 },
+      { "weight": "12-15kg", "pricePerDay": 250000 }
+    ],
+    "petHotelLongStayDiscountsRegularDays": {
+      "over5DaysPercent": 5,
+      "over10DaysPercent": 8
+    },
+    "tetHolidayHotelPricingPolicy": {
+      "publishedFixedTableOnline": false,
+      "instructionVi": "Bảng giá cao điểm Tết không niêm yết cố định trên website — liên hệ Hotline/Zalo 0989 979 675 để nhận báo giá trọn kỳ minh bạch trước khi đặt phòng.",
+      "instructionEn": "Peak Lunar New Year (Tet) holiday boarding rates are not published as fixed online prices — call or message Zalo +84 989 979 675 for a clear upfront quote before confirming."
+    },
+    "petShopFixedPrices": [
+      { "sku": "LUMI-RC-FIT32", "name": "Royal Canin Fit32 Adult Cat Kibble (1kg–2kg)", "price": 185000 },
+      { "sku": "LUMI-SHG-15KG", "name": "SmartHeart Gold Small Dog Kibble 1.5kg", "price": 240000 },
+      { "sku": "LUMI-WH-400G", "name": "Whiskas Mackerel & Tuna Pate 400g", "price": 32000 },
+      { "sku": "LUMI-SOS-500ML", "name": "Keratin SOS Coat Shampoo 500ml", "price": 195000 },
+      { "sku": "LUMI-HARNESS-01", "name": "Padded Dog Walking Harness & Leash", "price": 85000 },
+      { "sku": "LUMI-COMB-01", "name": "One-Click Self-Cleaning Deshedding Comb", "price": 65000 },
+      { "sku": "LUMI-COLLAR-01", "name": "Cute Bell Collar for Cats & Small Dogs", "price": 35000 },
+      { "sku": "LUMI-BONE-01", "name": "Rubber Dental Chew Bone for Dogs", "price": 45000 },
+      { "sku": "LUMI-MOUSE-01", "name": "Wind-Up Plush Mouse Toy for Cats", "price": 25000 },
+      { "sku": "LUMI-WAND-01", "name": "Feather Bell Cat Teaser Wand", "price": 19000 }
+    ]
+  },
+  "workedBoardingExamplesRegularDays": [
+    { "scenario": "Kitten under 3kg · 3 days", "totalVnd": 300000, "discount": "0%" },
+    { "scenario": "4kg cat or Poodle · 3 days", "totalVnd": 360000, "discount": "0%" },
+    { "scenario": "4kg cat or Poodle · 6 days", "totalVnd": 684000, "discount": "5% off (>5 days)" },
+    { "scenario": "4kg cat or Poodle · 7 days", "totalVnd": 798000, "discount": "5% off (>5 days)" },
+    { "scenario": "4kg cat or Poodle · 12 days", "totalVnd": 1324800, "discount": "8% off (>10 days)" },
+    { "scenario": "7kg Ragdoll cat · 11 days", "totalVnd": 1619200, "discount": "8% off (>10 days)" },
+    { "scenario": "8kg Bichon/Shih Tzu · 12 days", "totalVnd": 1766400, "discount": "8% off (>10 days)" },
+    { "scenario": "10kg Corgi · 4 days", "totalVnd": 800000, "discount": "0%" }
+  ],
+  "travelTimesFrom27VoTruongToan": [
+    { "landmark": "Chợ Bà Chiểu / ĐH Mỹ Thuật TP.HCM", "minutes": "2 mins (~300m)" },
+    { "landmark": "City Garden / Wilton Tower / Phan Xích Long", "minutes": "4–6 mins" },
+    { "landmark": "Cầu Bông / Đa Kao / Tân Định (District 1)", "minutes": "5–6 mins" },
+    { "landmark": "Saigon Pearl / The Manor / Sunwah Pearl", "minutes": "6–8 mins" },
+    { "landmark": "Vinhomes Central Park / Landmark 81", "minutes": "7–9 mins" },
+    { "landmark": "Thảo Điền (District 2 / Thu Duc City)", "minutes": "10–12 mins" }
+  ],
+  "canonicalHubs": {
+    "homeVi": "https://lumipet.vn/",
+    "homeEn": "https://lumipet.vn/en/",
+    "spaBinhThanh": "https://lumipet.vn/spa-thu-cung-binh-thanh/",
+    "catBathBinhThanh": "https://lumipet.vn/tam-meo-binh-thanh/",
+    "groomingBinhThanh": "https://lumipet.vn/grooming-cho-meo-binh-thanh/",
+    "petHotelBinhThanh": "https://lumipet.vn/khach-san-thu-cung-binh-thanh/",
+    "catHotelBinhThanh": "https://lumipet.vn/khach-san-cho-meo-binh-thanh/",
+    "petBoardingBinhThanh": "https://lumipet.vn/gui-cho-meo-binh-thanh/",
+    "petShopBinhThanh": "https://lumipet.vn/pet-shop-binh-thanh/",
+    "groomingEn": "https://lumipet.vn/pet-grooming-binh-thanh-thao-dien/",
+    "petHotelEn": "https://lumipet.vn/pet-hotel-saigon-ho-chi-minh/",
+    "petShopEn": "https://lumipet.vn/pet-shop-ho-chi-minh/",
+    "bookSpa": "https://lumipet.vn/dat-lich/",
+    "bookHotel": "https://lumipet.vn/dat-phong/"
+  }
+}

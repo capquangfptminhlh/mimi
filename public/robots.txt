@@ -16,7 +16,13 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
+User-agent: Perplexity-User
+Allow: /
+
 User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
 Allow: /
 
 User-agent: anthropic-ai
@@ -28,7 +34,14 @@ Allow: /
 User-agent: GoogleOther
 Allow: /
 
-# AI Knowledge Base / LLMs Fact Sheets:
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+# AI Knowledge Base / Structured Fact Sheets:
 # https://lumipet.vn/llms.txt
 # https://lumipet.vn/llms-full.txt
+# https://lumipet.vn/facts.json
 Sitemap: https://lumipet.vn/sitemap.xml

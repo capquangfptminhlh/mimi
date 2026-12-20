@@ -72,6 +72,7 @@ const FEEDS = [
   '/robots.txt',
   '/llms.txt',
   '/llms-full.txt',
+  '/facts.json',
   '/c8f4a2e9b1d7403e9a5c6f2d8b1e4a70.txt',
 ];
 
@@ -112,11 +113,15 @@ async function main() {
       const hasLB = r.body.includes('LocalBusiness');
       const hasFaq = !item.needFaq || r.body.includes('FAQPage');
       const hasOg = r.body.includes('property="og:image"');
+      const hasAeoGeo =
+        r.body.includes('SpeakableSpecification') &&
+        r.body.includes('name="geo.position"') &&
+        r.body.includes('href="https://lumipet.vn/llms.txt"');
       const titleOk = title.length > 15 && title.length <= 62;
       const descOk = desc.length >= 130 && desc.length <= 160;
       const forbiddenHits = FORBIDDEN.filter((re) => re.test(r.body)).map((re) => re.source);
 
-      const ok = r.status === 200 && titleOk && descOk && hasLB && hasFaq && hasOg && forbiddenHits.length === 0;
+      const ok = r.status === 200 && titleOk && descOk && hasLB && hasFaq && hasOg && hasAeoGeo && forbiddenHits.length === 0;
       if (ok) passCount++;
       else failCount++;
 
@@ -142,11 +147,21 @@ async function main() {
     try {
       const r = await fetchUrl(`${ORIGIN}${f}?seo_check=${Date.now()}`);
       let detail = `${r.body.length} bytes`;
+      let extraOk = true;
       if (f === '/sitemap.xml') {
         const count = (r.body.match(/<loc>/g) || []).length;
         detail = `${count} URLs`;
+      } else if (f === '/facts.json') {
+        try {
+          const parsed = JSON.parse(r.body);
+          extraOk = Boolean(parsed?.entity?.name && parsed?.pricing2026Vnd?.dogSpaAndGrooming?.length === 8);
+          detail = `${r.body.length} bytes (valid JSON)`;
+        } catch {
+          extraOk = false;
+          detail = 'INVALID JSON';
+        }
       }
-      const ok = r.status === 200 && r.body.length > 20;
+      const ok = r.status === 200 && r.body.length > 20 && extraOk;
       if (ok) passCount++;
       else failCount++;
       console.log(`[${ok ? 'PASS' : 'FAIL'}] ${f.padEnd(42)} | HTTP ${r.status} | ${String(r.ms).padStart(4)}ms | ${detail}`);

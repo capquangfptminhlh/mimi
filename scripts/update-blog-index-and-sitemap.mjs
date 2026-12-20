@@ -5,7 +5,7 @@ const PUBLIC_DIR = path.resolve('public');
 const BLOG_INDEX = path.join(PUBLIC_DIR, 'bai-viet', 'index.html');
 const SITEMAP_PATH = path.join(PUBLIC_DIR, 'sitemap.xml');
 const ORIGIN = 'https://lumipet.vn';
-const TODAY = '2026-12-10';
+const TODAY = '2026-12-20';
 
 // 1. Update public/bai-viet/index.html (CollectionPage + ItemList + feature new AEO/GEO articles)
 let html = fs.readFileSync(BLOG_INDEX, 'utf8').replace(/\r\n/g, '\n');

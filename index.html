@@ -17,6 +17,9 @@
     <link rel="alternate" hreflang="en" href="https://lumipet.vn/en/" />
     <link rel="alternate" hreflang="x-default" href="https://lumipet.vn/" />
     <link rel="sitemap" type="application/xml" href="./sitemap.xml" />
+    <link rel="alternate" type="text/markdown" title="Lumi Pet AI Knowledge Base (llms.txt)" href="https://lumipet.vn/llms.txt" />
+    <link rel="alternate" type="text/markdown" title="Lumi Pet Full Fact Sheet (llms-full.txt)" href="https://lumipet.vn/llms-full.txt" />
+    <link rel="alternate" type="application/json" title="Lumi Pet Structured Facts (facts.json)" href="https://lumipet.vn/facts.json" />
     <meta property="og:title" content="Lumi Pet | Tắm Chó Mèo, Cắt Tỉa &amp; Hotel Phường Gia Định" />
     <meta property="og:description" content="Lumi Pet 27 Võ Trường Toản, Phường Gia Định (Bình Thạnh): tắm chó từ 140k, tắm mèo từ 160k, cắt tỉa từ 290k, gửi chó mèo Hotel 24/7 từ 100k. Đặt lịch ngay." />
     <meta property="og:type" content="website" />
@@ -47,7 +50,7 @@
             "@type": "WebPage",
             "url": "https://lumipet.vn/",
             "inLanguage": "vi",
-            "dateModified": "2026-12-15",
+            "dateModified": "2026-12-20",
             "speakable": {
               "@type": "SpeakableSpecification",
               "cssSelector": ["h1", "meta[name='description']"]
@@ -62,7 +65,43 @@
             "url": "https://lumipet.vn/",
             "telephone": "+84989979675",
             "availableLanguage": ["Vietnamese", "English"],
+            "currenciesAccepted": "VND",
+            "paymentAccepted": "Cash, Bank Transfer, QR Pay",
             "priceRange": "19.000₫ – 850.000₫",
+            "knowsAbout": [
+              "Spa thú cưng Bình Thạnh",
+              "Tắm chó 10 bước sấy tay 100%",
+              "Tắm mèo khu riêng không dùng lồng sấy",
+              "Grooming cắt tỉa lông Poodle Corgi Phốc sóc",
+              "Khách sạn thú cưng 24/7 Bình Thạnh",
+              "Khách sạn cho mèo phòng riêng tách biệt chó",
+              "Gửi chó mèo qua đêm Phường Gia Định",
+              "Pet Shop Bình Thạnh",
+              "Dog and cat grooming Ho Chi Minh City",
+              "24/7 Pet hotel Saigon",
+              "Cage-free hand-dried pet spa Binh Thanh",
+              "Pet shop Ho Chi Minh City near Thao Dien and Vinhomes"
+            ],
+            "amenityFeature": [
+              {"@type": "LocationFeatureSpecification", "name": "100% Hand Drying (Zero Heated Drying Cages)", "value": true},
+              {"@type": "LocationFeatureSpecification", "name": "Separate Quiet Cat Grooming & Boarding Wing", "value": true},
+              {"@type": "LocationFeatureSpecification", "name": "24/7 On-Site Pet Hotel Staff Supervision", "value": true},
+              {"@type": "LocationFeatureSpecification", "name": "24/24 Air Conditioning", "value": true},
+              {"@type": "LocationFeatureSpecification", "name": "Daily Zalo Video Updates", "value": true},
+              {"@type": "LocationFeatureSpecification", "name": "English-Friendly Zalo & In-Store Support", "value": true}
+            ],
+            "potentialAction": [
+              {
+                "@type": "ReserveAction",
+                "name": "Đặt lịch Spa & Grooming Lumi Pet",
+                "target": {"@type": "EntryPoint", "urlTemplate": "https://lumipet.vn/dat-lich/", "actionPlatform": ["http://schema.org/DesktopWebPlatform", "http://schema.org/MobileWebPlatform"]}
+              },
+              {
+                "@type": "ReserveAction",
+                "name": "Đặt phòng Khách sạn thú cưng 24/7",
+                "target": {"@type": "EntryPoint", "urlTemplate": "https://lumipet.vn/dat-phong/", "actionPlatform": ["http://schema.org/DesktopWebPlatform", "http://schema.org/MobileWebPlatform"]}
+              }
+            ],
             "image": [
               "https://lumipet.vn/images/vn-hero-spa.jpg",
               "https://lumipet.vn/lumi-brand-mark.svg"
