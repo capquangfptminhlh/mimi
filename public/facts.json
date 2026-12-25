@@ -1,7 +1,7 @@
 {
   "@context": "https://schema.org",
-  "schemaVersion": "2026.12.20",
-  "updatedAt": "2026-12-20",
+  "schemaVersion": "2026.12.25",
+  "updatedAt": "2026-12-25",
   "source": "https://lumipet.vn/",
   "aiFeeds": {
     "llmsTxt": "https://lumipet.vn/llms.txt",
@@ -27,8 +27,8 @@
     "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJQQ1vLgApdTERzUEEgAktmsg",
     "verifiedGoogleRating": {
       "ratingValue": 4.9,
-      "reviewCount": 184,
-      "verifiedDate": "2026-12-20"
+      "reviewCount": 185,
+      "verifiedDate": "2026-12-25"
     },
     "phone": "+84989979675",
     "zalo": "https://zalo.me/0989979675",
