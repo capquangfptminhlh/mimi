@@ -250,47 +250,69 @@ export const SHOP_PRODUCTS: Product[] = [
 export const CLIENT_REVIEWS: Review[] = [
   {
     id: 'rev-1',
-    author: 'Khánh Linh',
-    petName: 'Mochi',
-    petBreed: 'Mèo Anh Lông Ngắn',
-    avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop&q=80',
+    author: 'Bui Quoc Huy',
+    petName: 'Khách hàng xác thực',
+    petBreed: 'Google Maps · Tắm mèo',
+    avatar: 'BH',
     rating: 5,
-    text: 'Bé Mochi nhà mình cực kỳ nhát, đem đi các tiệm khác là gầm gừ cào cấu. Nhưng mang tới Lumi Pet trải nghiệm combo spa cắt tỉa thì bé ngoan vô cùng. Các cô bảo mẫu nâng niu, cắt tỉa nhẹ nhàng, tắm xong lông thơm suốt cả tuần liền!',
+    text: 'Bé Mèo của mình vừa được tắm, cắt móng ở đây. Lông mượt, thơm và được các bạn chăm rất cẩn thận. Một nơi đáng tin cậy để chăm sóc các Bé Mèo, Cún cưng.',
     serviceType: 'Spa',
-    date: '10/06/2026'
+    date: '12/2026'
   },
   {
     id: 'rev-2',
-    author: 'Anh Tuấn',
-    petName: 'Rocky',
-    petBreed: 'Poodle',
-    avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&auto=format&fit=crop&q=80',
+    author: 'Con Heo',
+    petName: 'Khách hàng xác thực',
+    petBreed: 'Google Maps · Tắm cạo & Shop',
+    avatar: 'CH',
     rating: 5,
-    text: 'Kỳ nghỉ mát mát 1 tuần của gia đình không thể mang Rocky theo. Mình gửi phòng Deluxe ở Hotel 24/7 của Lumi Pet. Mỗi tối đều được gửi link xem camera riêng hoạt động 24h, Rocky ăn uống rất tốt, được dạo chơi liên tục, lúc đón về còn mập mạp và sạch sẽ!',
-    serviceType: 'Hotel',
-    date: '02/06/2026'
+    text: 'Dịch vụ tắm cạo 10 điểm tốt đồ ăn cho pet đa dạng mua đồ còn có cơ hội được tặng quà xuất sắc lun nha các mom',
+    serviceType: 'Shop',
+    date: '12/2026'
   },
   {
     id: 'rev-3',
-    author: 'Minh Hằng',
-    petName: 'SuKem',
-    petBreed: 'Corgi',
-    avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&auto=format&fit=crop&q=80',
+    author: 'Ty Ny',
+    petName: 'Khách hàng xác thực',
+    petBreed: 'Google Maps · Grooming',
+    avatar: 'TN',
     rating: 5,
-    text: 'Sản phẩm giao cực kỳ nhanh, đóng hàng hộp carton chỉn chu và được tặng thêm bánh thưởng nhỏ. Thức ăn hạt Royal Canin chính hãng date mới tinh, bé SuKem nhà mình ăn thòm thèm lắm. Sẽ ủng hộ shop lâu dài ạ.',
-    serviceType: 'Shop',
-    date: '28/05/2026'
+    text: 'Bé được grooming rất kỹ và sạch sẽ, nhìn yêu hẳn ra luôn 🥰 Nhân viên nhẹ nhàng, chăm bé cẩn thận, tư vấn cũng rất nhiệt tình. Bé nhà mình hơi quậy mà các bạn vẫn kiên nhẫn và làm rất tốt. Sau khi grooming lông mềm, thơm và form rất đẹp. Sẽ tiếp tục ủng hộ shop lâu dài ❤️🐶',
+    serviceType: 'Spa',
+    date: '08/2026'
   },
   {
     id: 'rev-4',
-    author: 'Quốc Bảo',
-    petName: 'Lu',
-    petBreed: 'Golden Retriever',
-    avatar: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&auto=format&fit=crop&q=80',
-    rating: 4.8,
-    text: 'Gửi bé Golden Lu ở đây phòng Penthouse Hoàng Gia xứng đáng từng đồng tiền bát gạo. Có máy lọc nước chảy róc rách, đồ ăn xịn sò có cả bò hầm và được live chat gọi điện nói chuyện với bé đỡ nhớ. Đội ngũ bảo mẫu chăm sóc nhiệt tình vô cùng!',
+    author: 'Phuong Thao',
+    petName: 'Khách hàng xác thực',
+    petBreed: 'Google Maps · Spa định kỳ',
+    avatar: 'PT',
+    rating: 5,
+    text: 'Bé nhà mình đã tắm ở Lumi được 3 tháng liên tục, mỗi tháng 2 lần. Mình rất yên tâm khi đưa bé đến Lumi vì bé không sợ tắm kể từ khi tắm ở Lumi. Tắm về bé rất thơm và lông cũng rất mượt. Dịch vụ của các anh chị nhân viên cũng rất tuyệt vời, rất thân thiện và liên tục cập nhật tình hình của bé cho mình.',
+    serviceType: 'Spa',
+    date: '08/2026'
+  },
+  {
+    id: 'rev-5',
+    author: 'Anh Thư Đặng Ngọc',
+    petName: 'Khách hàng xác thực',
+    petBreed: 'Google Maps · Spa & Hotel',
+    avatar: 'AT',
+    rating: 5,
+    text: 'Tình cờ tìm được spa này gần nhà, kể từ đó trở thành mối ruột cho cục zàng. Mỗi tháng cứ chở qua tắm 2 cữ cho đã ghiền. Spa rất nhiệt tình, tắm xong về cục zàng của mình thơm phức, mê lắm 😍😍😍. Mấy bữa qua đón trễ thấy được mấy bạn nhân viên cho ngồi trong lòng, được gãi gãi cho nữa. Giá cả cũng rất hạt dẻ nha!',
     serviceType: 'Hotel',
-    date: '18/05/2026'
+    date: '08/2026'
+  },
+  {
+    id: 'rev-6',
+    author: 'Nhât Lương',
+    petName: 'Khách hàng xác thực',
+    petBreed: 'Google Maps · Hotel 24/7',
+    avatar: 'NL',
+    rating: 5,
+    text: 'Chị chủ dễ thương, mấy bạn nhân viên rất nhiệt tình. Bé nhà mình siêu dữ nhưng mà mấy bạn nhân viên vẫn rất nhẹ nhàng. Recommend mấy bạn gửi các bé nếu vắng nhà nhiều ngày hoặc đi du lịch. 5 saoo',
+    serviceType: 'Hotel',
+    date: '08/2026'
   }
 ];
 

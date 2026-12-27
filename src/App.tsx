@@ -621,7 +621,7 @@ export default function App() {
               ? 'Cuối tuần cao điểm (08:00 – 21:00) · Đặt lịch trước 1–2 tiếng để bé vào tắm ngay, không chờ'
               : 'Khung giờ cao điểm tan làm (đến 21:00) · Đặt trước để giữ bàn cho bé, không phải chờ')
             : isOpen
-              ? 'Đang mở cửa (08:00 – 21:00) · 4.9★ (185 đánh giá Google Maps) · 27 Võ Trường Toản, P. Gia Định'
+              ? 'Đang mở cửa (08:00 – 21:00) · 4.9★ (187 đánh giá Google Maps) · 27 Võ Trường Toản, P. Gia Định'
               : 'Ngoài giờ Spa (mở lại 08:00 sáng mai) · Khách sạn thú cưng vẫn trực trông bé 24/7';
         return (
           <div
@@ -952,35 +952,78 @@ export default function App() {
 
             {/* Client Reviews Section */}
             <section className="py-16 px-4 max-w-7xl mx-auto">
-              <div className="text-center max-w-xl mx-auto mb-10">
-                <span className="text-orange-550 text-xs font-bold uppercase tracking-widest block mb-2">Đánh giá thực tế</span>
-                <h2 className="text-3xl font-extrabold text-gray-900 font-display">Phản Hồi Từ Khách Hàng</h2>
-                <p className="text-gray-550 text-sm mt-2">Tính minh bạch hàng đầu, tất cả đánh giá đều đến từ các ba mẹ có nick thật, thú thật được lưu trữ trên bản đồ và mạng xã hội.</p>
+              {/* Verified 5-Point Trust Bar */}
+              <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 mb-12">
+                <div className="bg-amber-50/80 border border-amber-200/70 rounded-2xl p-3.5 text-center">
+                  <div className="text-sm font-extrabold text-amber-700">4,9★ · 187 Đánh giá</div>
+                  <div className="text-[11px] text-gray-600 mt-0.5">181 lượt 5★ thật trên Google Maps</div>
+                </div>
+                <div className="bg-orange-50/70 border border-orange-200/70 rounded-2xl p-3.5 text-center">
+                  <div className="text-sm font-extrabold text-orange-700">100% Thợ Sấy Tay</div>
+                  <div className="text-[11px] text-gray-600 mt-0.5">Tuyệt đối không nhốt lồng sấy nhiệt</div>
+                </div>
+                <div className="bg-emerald-50/70 border border-emerald-200/70 rounded-2xl p-3.5 text-center">
+                  <div className="text-sm font-extrabold text-emerald-700">Khử Khuẩn UV Mỗi Ca</div>
+                  <div className="text-[11px] text-gray-600 mt-0.5">Tiệt trùng kéo, tông đơ &amp; bàn làm việc</div>
+                </div>
+                <div className="bg-sky-50/70 border border-sky-200/70 rounded-2xl p-3.5 text-center">
+                  <div className="text-sm font-extrabold text-sky-700">Khu Mèo Tách Chó</div>
+                  <div className="text-[11px] text-gray-600 mt-0.5">Phòng tắm &amp; Hotel yên tĩnh giảm stress</div>
+                </div>
+                <div className="bg-violet-50/70 border border-violet-200/70 rounded-2xl p-3.5 text-center col-span-2 sm:col-span-1">
+                  <div className="text-sm font-extrabold text-violet-700">Video Zalo Mỗi Ngày</div>
+                  <div className="text-[11px] text-gray-600 mt-0.5">Báo giá rõ trước khi làm · Trực 24/7</div>
+                </div>
               </div>
 
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+              <div className="text-center max-w-2xl mx-auto mb-10">
+                <span className="text-orange-550 text-xs font-bold uppercase tracking-widest block mb-2">Trích nguyên văn từ Google Maps · 4,9★ (187 đánh giá)</span>
+                <h2 className="text-3xl font-extrabold text-gray-900 font-display">Phản Hồi Thật Từ Khách Hàng</h2>
+                <p className="text-gray-550 text-sm mt-2">Toàn bộ nhận xét dưới đây được trích nguyên văn từ khách hàng thực tế đã trải nghiệm tại Lumi Pet 27 Võ Trường Toản và lưu công khai trên Google Maps.</p>
+              </div>
+
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 {CLIENT_REVIEWS.map(rev => (
-                  <div key={rev.id} className="bg-white p-5 rounded-3xl border border-orange-50 shadow-sm flex flex-col justify-between">
+                  <div key={rev.id} className="bg-white p-5 rounded-3xl border border-orange-100 shadow-sm flex flex-col justify-between">
                     <div>
                       <div className="flex items-center space-x-1 text-sm text-amber-500 mb-2.5">
                         {[...Array(5)].map((_, i) => (
                           <Star key={i} className={`w-3.5 h-3.5 ${i < Math.floor(rev.rating) ? 'fill-amber-500 text-amber-500' : 'text-gray-200'}`} />
                         ))}
-                        <span className="text-xs font-bold text-gray-400 ml-1">({rev.rating})</span>
+                        <span className="text-xs font-bold text-gray-400 ml-1">5.0 · Google Maps</span>
                       </div>
-                      <p className="text-xs text-gray-650 leading-relaxed italic">"{rev.text}"</p>
+                      <p className="text-xs text-gray-700 leading-relaxed italic">"{rev.text}"</p>
                     </div>
 
-                    <div className="flex items-center space-x-3 mt-4 pt-4 border-t border-slate-50">
-                      <img src={rev.avatar} alt={rev.author} className="w-9 h-9 rounded-full object-cover border border-orange-200" />
+                    <div className="flex items-center space-x-3 mt-4 pt-4 border-t border-slate-100">
+                      <div className="w-9 h-9 rounded-full bg-orange-100 text-orange-700 font-extrabold text-xs flex items-center justify-center border border-orange-200 shrink-0">
+                        {rev.avatar}
+                      </div>
                       <div>
                         <span className="block text-xs font-bold text-gray-800">{rev.author}</span>
-                        <span className="block text-[10px] text-orange-500 font-semibold">{rev.petName} ({rev.petBreed})</span>
+                        <span className="block text-[10px] text-orange-600 font-semibold">{rev.petBreed}</span>
                       </div>
                       <span className="ml-auto text-[10px] bg-slate-100 px-2 py-0.5 rounded-full text-gray-550">{rev.serviceType}</span>
                     </div>
                   </div>
                 ))}
+              </div>
+
+              <div className="text-center mt-8 flex flex-wrap items-center justify-center gap-3">
+                <a
+                  href="https://www.google.com/maps/place/?q=place_id:ChIJQQ1vLgApdTERzUEEgAktmsg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-orange-500 hover:bg-orange-600 text-white text-xs font-bold shadow-sm transition-colors"
+                >
+                  Xem đủ 187 đánh giá gốc trên Google Maps →
+                </a>
+                <a
+                  href="/bai-viet/danh-gia-thuc-te-khach-hang-lumi-pet-binh-thanh/"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white hover:bg-orange-50 text-orange-600 border border-orange-200 text-xs font-bold transition-colors"
+                >
+                  Đọc tổng hợp phản hồi khách Bình Thạnh
+                </a>
               </div>
             </section>
           </div>

@@ -689,7 +689,7 @@
       return {
         mode: 'open',
         dotClass: '',
-        shortText: 'Đang mở cửa (08:00 – 21:00) · 4.9★ (181 đánh giá Google Maps) · Đặt trước để bé vào tắm ngay',
+        shortText: 'Đang mở cửa (08:00 – 21:00) · 4.9★ (187 đánh giá Google Maps) · Đặt trước để bé vào tắm ngay',
         pulseTitle: 'Lumi Pet đang mở cửa (08:00 – 21:00)',
         pulseSub: 'Chọn khung giờ đẹp hôm nay · Không phụ thu ca tối · 27 Võ Trường Toản',
       };
@@ -707,8 +707,8 @@
   const formatAgoVi = (mins) => {
     const n = Number(mins) || 1;
     if (n < 60) return `${n} phút trước`;
-    const hrs = Math.floor(n / 60);
-    return `${hrs} giờ trước`;
+    if (n < 1440) return `${Math.floor(n / 60)} giờ trước`;
+    return `${Math.floor(n / 1440)} ngày trước`;
   };
 
   const mountLiveRibbon = () => {
@@ -767,7 +767,7 @@
         icon: '⭐',
         kicker: 'Xác thực Google Maps',
         isReal: false,
-        title: '4.9/5.0 ★ từ 181 đánh giá thực tế',
+        title: '4.9/5.0 ★ từ 187 đánh giá Google Maps',
         sub: 'Lumi Pet 27 Võ Trường Toản · Cách Chợ Bà Chiểu ~300m',
         cta: 'Giữ lịch',
       },

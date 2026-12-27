@@ -1,8 +1,13 @@
 import http from 'node:http';
 import https from 'node:https';
 import url from 'node:url';
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const PORT = Number(process.env.PORT || 3001);
+const ACTIVITY_FILE = (process.env.ACTIVITY_FILE || path.join(__dirname, 'recent-activity.json')).trim();
 const ZALO_BOT_TOKEN = (process.env.ZALO_BOT_TOKEN || '').trim();
 const ZALO_CHAT_ID = (process.env.ZALO_CHAT_ID || '').trim();
 const ZALO_API_URL = process.env.ZALO_API_URL || 'https://bot-api.zaloplatforms.com';
@@ -19,9 +24,39 @@ const RATE_LIMIT_MAX = 12;
 const MAX_TRACKED_IPS = 5000;
 
 // 100% REAL anonymized recent activity buffer (stores ONLY safe service category + timestamp, ZERO PII)
+// Persisted to disk so real anonymized bookings survive service restarts cleanly.
 const recentActivities = [];
-const ACTIVITY_TTL_MS = 24 * 60 * 60 * 1000;
+const ACTIVITY_TTL_MS = 48 * 60 * 60 * 1000;
 const MAX_ACTIVITIES = 20;
+
+function loadPersistedActivities() {
+  try {
+    if (!fs.existsSync(ACTIVITY_FILE)) return;
+    const raw = JSON.parse(fs.readFileSync(ACTIVITY_FILE, 'utf8'));
+    if (!Array.isArray(raw)) return;
+    const now = Date.now();
+    for (const item of raw) {
+      if (item && typeof item.service === 'string' && typeof item.ts === 'number' && now - item.ts <= ACTIVITY_TTL_MS) {
+        recentActivities.push({ service: item.service.slice(0, 80), ts: item.ts });
+      }
+      if (recentActivities.length >= MAX_ACTIVITIES) break;
+    }
+  } catch (err) {
+    console.warn('[LUMI-API] Could not load persisted activities:', err.message);
+  }
+}
+
+function savePersistedActivities() {
+  try {
+    const tmp = `${ACTIVITY_FILE}.tmp`;
+    fs.writeFileSync(tmp, JSON.stringify(recentActivities), 'utf8');
+    fs.renameSync(tmp, ACTIVITY_FILE);
+  } catch (err) {
+    console.warn('[LUMI-API] Could not persist activities:', err.message);
+  }
+}
+
+loadPersistedActivities();
 
 function classifyRealService(rawText) {
   const s = String(rawText || '').toLowerCase();
@@ -50,6 +85,7 @@ function recordRealActivity(rawText) {
   while (recentActivities.length > MAX_ACTIVITIES) {
     recentActivities.pop();
   }
+  savePersistedActivities();
 }
 
 function getFreshActivities() {

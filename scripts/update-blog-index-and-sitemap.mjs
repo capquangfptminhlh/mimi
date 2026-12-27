@@ -5,7 +5,7 @@ const PUBLIC_DIR = path.resolve('public');
 const BLOG_INDEX = path.join(PUBLIC_DIR, 'bai-viet', 'index.html');
 const SITEMAP_PATH = path.join(PUBLIC_DIR, 'sitemap.xml');
 const ORIGIN = 'https://lumipet.vn';
-const TODAY = '2026-12-25';
+const TODAY = '2026-12-27';
 
 // 1. Update public/bai-viet/index.html (CollectionPage + ItemList + feature new AEO/GEO articles)
 let html = fs.readFileSync(BLOG_INDEX, 'utf8').replace(/\r\n/g, '\n');
@@ -46,6 +46,9 @@ const newSchema = `<script type="application/ld+json">\n${JSON.stringify(
         { '@type': 'ListItem', position: 20, name: 'Pet Shop Ho Chi Minh: Royal Canin, SmartHeart, Whiskas & Delivery', url: `${ORIGIN}/bai-viet/pet-shop-food-accessories-delivery-binh-thanh-thao-dien/` },
         { '@type': 'ListItem', position: 21, name: 'Cửa hàng thú cưng & Pet Shop Bình Thạnh mở đến 21h', url: `${ORIGIN}/bai-viet/cua-hang-thu-cung-pet-shop-binh-thanh-thuc-an-phu-kien/` },
         { '@type': 'ListItem', position: 22, name: '6 Tiêu chuẩn chọn Khách sạn thú cưng Bình Thạnh an toàn', url: `${ORIGIN}/bai-viet/tieu-chuan-chon-khach-san-thu-cung-binh-thanh-an-toan/` },
+        { '@type': 'ListItem', position: 23, name: 'Đánh Giá Thực Tế Lumi Pet Bình Thạnh (4,9★ · 187 Review)', url: `${ORIGIN}/bai-viet/danh-gia-thuc-te-khach-hang-lumi-pet-binh-thanh/` },
+        { '@type': 'ListItem', position: 24, name: 'Quy Chuẩn Khử Khuẩn UV & Sấy Tay 100% Tại Lumi Pet', url: `${ORIGIN}/bai-viet/quy-chuan-ve-sinh-khu-khuan-uv-say-tay-lumi-pet/` },
+        { '@type': 'ListItem', position: 25, name: 'Một Ngày Thực Tế Tại Khách Sạn Thú Cưng Lumi Pet 24/7', url: `${ORIGIN}/bai-viet/mot-ngay-thuc-te-tai-khach-san-thu-cung-lumi-pet-24-7/` },
       ],
     },
   },
@@ -55,7 +58,10 @@ const newSchema = `<script type="application/ld+json">\n${JSON.stringify(
 
 html = html.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, newSchema);
 
-const newCards = `<section><h2>Mới cập nhật (Cẩm Nang Tuyến Đường · Noel/Tết 2027 &amp; Giống Chó Mèo)</h2><div class="blog-grid">
+const newCards = `<section><h2>Mới cập nhật (Thực Chứng E-E-A-T · Tuyến Đường · Noel/Tết 2027 &amp; Giống Chó Mèo)</h2><div class="blog-grid">
+<a class="blog-card" href="./danh-gia-thuc-te-khach-hang-lumi-pet-binh-thanh/"><img src="../images/pet-real-80.jpg" alt="Tổng hợp 187 đánh giá thực tế 4,9 sao Google Maps về Lumi Pet Bình Thạnh" loading="lazy"><div class="blog-card-body"><span class="blog-card-tag">Thực Chứng · 4,9★ (187 Review)</span><h2>Khách Hàng Bình Thạnh Nói Gì Qua 187 Đánh Giá 4,9★ Lumi Pet?</h2><p>Trích nguyên văn nhận xét khách hàng thật trên Google Maps về Spa tắm mèo, cắt tỉa &amp; Pet Hotel 24/7.</p></div></a>
+<a class="blog-card" href="./quy-chuan-ve-sinh-khu-khuan-uv-say-tay-lumi-pet/"><img src="../images/pet-real-81.jpg" alt="Quy chuẩn vệ sinh khử khuẩn UV mỗi ca và sấy tay 100 phần trăm tại Lumi Pet" loading="lazy"><div class="blog-card-body"><span class="blog-card-tag">E-E-A-T · Quy Chuẩn An Toàn</span><h2>Quy Chuẩn Vệ Sinh, Khử Khuẩn UV &amp; Sấy Tay 100% Tại Lumi Pet</h2><p>Chi tiết khử khuẩn dụng cụ tia UV giữa mỗi ca, tách khu mèo yên tĩnh &amp; sấy tay ion không dùng lồng sấy.</p></div></a>
+<a class="blog-card" href="./mot-ngay-thuc-te-tai-khach-san-thu-cung-lumi-pet-24-7/"><img src="../images/pet-real-82.jpg" alt="Một ngày thực tế tại Khách sạn thú cưng Lumi Pet 24/7 Bình Thạnh" loading="lazy"><div class="blog-card-body"><span class="blog-card-tag">Pet Hotel 24/7 · Nhật Ký Thực Tế</span><h2>Một Ngày Thực Tế Tại Khách Sạn Thú Cưng Lumi Pet 24/7</h2><p>Lịch chăm bé theo 5 khung giờ, ca trực đêm 24/7, máy lạnh 24/24 và gửi video Zalo thực tế mỗi ngày.</p></div></a>
 <a class="blog-card" href="./spa-tam-cho-meo-truc-phan-dang-luu-bach-dang-le-van-duyet/"><img src="../images/bai-truc-phan-dang-luu.jpg" alt="Tắm chó mèo trục Phan Đăng Lưu Bạch Đằng Lê Văn Duyệt" loading="lazy"><div class="blog-card-body"><span class="blog-card-tag">Tuyến Đường · Lõi 1–3p</span><h2>Tắm Chó Mèo Trục Phan Đăng Lưu, Bạch Đằng, Lê Văn Duyệt</h2><p>Lộ trình 1–3 phút quanh Chợ Bà Chiểu, BV Gia Định, Lăng Ông sang Lumi Pet 27 Võ Trường Toản.</p></div></a>
 <a class="blog-card" href="./spa-gui-cho-meo-truc-dinh-bo-linh-xo-viet-nghe-tinh-chu-van-an/"><img src="../images/bai-truc-dinh-bo-linh.jpg" alt="Spa và gửi chó mèo trục Đinh Bộ Lĩnh Chu Văn An Nguyễn Xí" loading="lazy"><div class="blog-card-body"><span class="blog-card-tag">Tuyến Đường · Bình Thạnh</span><h2>Spa &amp; Gửi Chó Mèo Trục Đinh Bộ Lĩnh, Chu Văn An, Nguyễn Xí</h2><p>Hướng dẫn tránh kẹt xe giờ tan tầm &amp; gợi ý tắm ca tối tới 21h cho cư dân Phường Bình Thạnh.</p></div></a>
 <a class="blog-card" href="./tam-cho-meo-truc-no-trang-long-le-quang-dinh-phan-van-tri/"><img src="../images/bai-truc-no-trang-long.jpg" alt="Tắm chó mèo trục Nơ Trang Long Lê Quang Định Phan Văn Trị" loading="lazy"><div class="blog-card-body"><span class="blog-card-tag">Tuyến Đường · Bình Lợi Trung – Gò Vấp</span><h2>Tắm Chó Mèo Trục Nơ Trang Long, Lê Quang Định, Phan Văn Trị</h2><p>Lộ trình 1 trục thẳng 5–12 phút từ Bình Lợi Trung, Phạm Văn Đồng, CityLand sang Lumi Pet.</p></div></a>
@@ -200,6 +206,9 @@ for (const slug of blogSlugs) {
     'hand-dried-cat-grooming-separate-cat-hotel-saigon',
     'cua-hang-thu-cung-pet-shop-binh-thanh-thuc-an-phu-kien',
     'tieu-chuan-chon-khach-san-thu-cung-binh-thanh-an-toan',
+    'danh-gia-thuc-te-khach-hang-lumi-pet-binh-thanh',
+    'quy-chuan-ve-sinh-khu-khuan-uv-say-tay-lumi-pet',
+    'mot-ngay-thuc-te-tai-khach-san-thu-cung-lumi-pet-24-7',
   ].includes(slug);
 
   blogUrls.push({
