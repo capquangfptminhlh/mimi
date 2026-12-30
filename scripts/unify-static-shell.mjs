@@ -52,6 +52,7 @@ function renderHomepagePrerender(prefix) {
 <p style="margin-top:12px;font-size:13px;"><strong>Dịch vụ tại Phường Gia Định:</strong> <a href="${prefix}spa-thu-cung-phuong-gia-dinh/">Spa thú cưng Phường Gia Định</a> · <a href="${prefix}tam-cho-phuong-gia-dinh/">Tắm chó Phường Gia Định</a> · <a href="${prefix}tam-meo-phuong-gia-dinh/">Tắm mèo Phường Gia Định</a> · <a href="${prefix}cat-tia-long-cho-phuong-gia-dinh/">Cắt tỉa lông chó Phường Gia Định</a> · <a href="${prefix}khach-san-thu-cung-phuong-gia-dinh/">Khách sạn thú cưng Phường Gia Định</a></p>
 <p style="margin-top:6px;font-size:13px;"><strong>Phục vụ nhanh 12 phường lân cận (Bình Thạnh · Phú Nhuận · Q.1 · Gò Vấp · Thảo Điền):</strong> <a href="${prefix}spa-thu-cung-phuong-binh-thanh/">Phường Bình Thạnh</a> · <a href="${prefix}spa-thu-cung-phuong-binh-loi-trung/">Phường Bình Lợi Trung</a> · <a href="${prefix}spa-thu-cung-phuong-thanh-my-tay/">Phường Thạnh Mỹ Tây</a> · <a href="${prefix}spa-thu-cung-phuong-binh-quoi/">Phường Bình Quới</a> · <a href="${prefix}spa-thu-cung-phuong-cau-kieu-phu-nhuan/">Phường Cầu Kiệu (Phú Nhuận)</a> · <a href="${prefix}spa-thu-cung-phuong-duc-nhuan-phu-nhuan/">Phường Đức Nhuận (Phú Nhuận)</a> · <a href="${prefix}spa-thu-cung-phuong-phu-nhuan/">Phường Phú Nhuận</a> · <a href="${prefix}spa-thu-cung-phuong-tan-dinh-quan-1/">Phường Tân Định (Quận 1)</a> · <a href="${prefix}spa-thu-cung-phuong-sai-gon-quan-1/">Phường Sài Gòn (Quận 1)</a> · <a href="${prefix}spa-thu-cung-phuong-hanh-thong-go-vap/">Phường Hạnh Thông (Gò Vấp)</a> · <a href="${prefix}spa-thu-cung-phuong-an-nhon-go-vap/">Phường An Nhơn (Gò Vấp)</a> · <a href="${prefix}spa-thu-cung-phuong-an-khanh-thao-dien/">Phường An Khánh (Thảo Điền)</a></p>
 <p style="margin-top:6px;font-size:13px;"><strong>Mùa lễ Noel 2026 &amp; Tết 2027:</strong> <a href="${prefix}khach-san-thu-cung-tet-binh-thanh/">Khách sạn thú cưng &amp; Gửi chó mèo Tết 2027</a> · <a href="${prefix}spa-cho-meo-don-noel-tet-binh-thanh/">Tắm &amp; Cắt tỉa chó mèo đón Noel, Tết</a></p>
+<p style="margin-top:6px;font-size:13px;"><strong>Thực chứng uy tín &amp; Quy chuẩn E-E-A-T (4,9★ · 187 đánh giá Google Maps):</strong> <a href="${prefix}gioi-thieu/">Hồ sơ Fact Sheet Lumi Pet</a> · <a href="${prefix}bai-viet/danh-gia-thuc-te-khach-hang-lumi-pet-binh-thanh/">Tổng hợp 187 đánh giá 4,9★ thật</a> · <a href="${prefix}bai-viet/quy-chuan-ve-sinh-khu-khuan-uv-say-tay-lumi-pet/">Quy chuẩn khử khuẩn UV &amp; Sấy tay 100%</a> · <a href="${prefix}bai-viet/mot-ngay-thuc-te-tai-khach-san-thu-cung-lumi-pet-24-7/">Một ngày thực tế tại Khách sạn 24/7</a></p>
 <p style="margin-top:6px;font-size:13px;"><strong>English Guide (Expats in Ho Chi Minh City):</strong> <a href="${prefix}en/">Lumi Pet English Hub</a> · <a href="${prefix}pet-grooming-binh-thanh-thao-dien/">Dog &amp; Cat Grooming (Binh Thanh · Thao Dien)</a> · <a href="${prefix}pet-hotel-saigon-ho-chi-minh/">24/7 Pet Hotel Saigon</a> · <a href="${prefix}pet-shop-ho-chi-minh/">Pet Shop Ho Chi Minh</a></p>
 <p style="margin-top:6px;font-size:13px;"><strong>Tra cứu theo Quận cũ, Địa danh &amp; 100+ tuyến đường gần tiệm:</strong> <a href="${prefix}tam-cho-meo-gan-cho-ba-chieu/">Gần Chợ Bà Chiểu (300m)</a> · <a href="${prefix}tam-cho-meo-gan-phan-xich-long-mieu-noi/">Gần Phan Xích Long – Miếu Nổi</a> · <a href="${prefix}tam-cho-meo-gan-vinhomes-hang-xanh/">Gần Vinhomes – Hàng Xanh</a> · <a href="${prefix}spa-thu-cung-quan-phu-nhuan/">Quận Phú Nhuận</a> · <a href="${prefix}spa-thu-cung-quan-1/">Quận 1</a> · <a href="${prefix}spa-thu-cung-quan-go-vap/">Quận Gò Vấp</a> · <a href="${prefix}spa-thu-cung-quan-2-thao-dien/">Quận 2 (Thảo Điền)</a> · <a href="${prefix}spa-thu-cung-gan-cho-ba-chieu-vo-truong-toan/">Full 100+ đường quanh Chợ Bà Chiểu – Võ Trường Toản</a></p>
 </div><aside class="hero-side"><div class="eyebrow">Đặt lịch & Báo giá online</div><strong>Chọn cân nặng → xem ngay</strong>
@@ -404,6 +405,16 @@ function ensureArticleCta(html, prefix, relative) {
   return next;
 }
 
+function ensureTrustBar(html, normalizedRelative) {
+  if (normalizedRelative === 'index.html' || normalizedRelative.startsWith('bai-viet/')) return html;
+  if (html.includes('lumi-trust-bar') || !html.includes('<div class="grid">')) return html;
+  const isEnglish = /<html[^>]+lang=["']en["']/i.test(html);
+  const bar = isEnglish
+    ? `<section class="lumi-trust-bar" aria-label="5 Verified Standards at Lumi Pet Ho Chi Minh City"><div class="lumi-trust-item"><span class="lumi-trust-icon" aria-hidden="true">⭐</span><div><strong>4.9★ · 187 Reviews</strong><span>Verified Google Maps rating (181 five-star reviews)</span></div></div><div class="lumi-trust-item"><span class="lumi-trust-icon" aria-hidden="true">🌬️</span><div><strong>100% Hand-Dried</strong><span>Low-noise warm ion dryers — zero heated drying cages</span></div></div><div class="lumi-trust-item"><span class="lumi-trust-icon" aria-hidden="true">🧼</span><div><strong>UV Tool Sanitization</strong><span>Tools disinfected between every pet &amp; daily cabin care</span></div></div><div class="lumi-trust-item"><span class="lumi-trust-icon" aria-hidden="true">🐱</span><div><strong>Dog-Free Cat Wing</strong><span>Separate quiet cat grooming &amp; private A/C cat cabins</span></div></div><div class="lumi-trust-item"><span class="lumi-trust-icon" aria-hidden="true">🎥</span><div><strong>Daily Zalo Videos</strong><span>Real daily eating, play &amp; rest updates sent to owners</span></div></div></section>`
+    : `<section class="lumi-trust-bar" aria-label="5 Tiêu chuẩn xác thực tại Lumi Pet Bình Thạnh"><div class="lumi-trust-item"><span class="lumi-trust-icon" aria-hidden="true">⭐</span><div><strong>4,9★ · 187 Đánh giá</strong><span>Xác thực thực tế trên Google Maps (181 đánh giá 5★)</span></div></div><div class="lumi-trust-item"><span class="lumi-trust-icon" aria-hidden="true">🌬️</span><div><strong>100% Thợ Sấy Tay</strong><span>Máy sấy ion giảm ồn — không nhốt lồng sấy nhiệt</span></div></div><div class="lumi-trust-item"><span class="lumi-trust-icon" aria-hidden="true">🧼</span><div><strong>Khử Khuẩn UV Mỗi Ca</strong><span>Vệ sinh dụng cụ, bàn cắt &amp; khử trùng cabin mỗi ngày</span></div></div><div class="lumi-trust-item"><span class="lumi-trust-icon" aria-hidden="true">🐱</span><div><strong>Khu Mèo Tách Chó</strong><span>Không gian tắm &amp; lưu trú riêng yên tĩnh, chống stress</span></div></div><div class="lumi-trust-item"><span class="lumi-trust-icon" aria-hidden="true">🎥</span><div><strong>Video Zalo Mỗi Ngày</strong><span>Cập nhật trực tiếp tình hình ăn ngủ &amp; tương tác của bé</span></div></div></section>`;
+  return html.replace('<div class="grid">', `${bar}\n<div class="grid">`);
+}
+
 function requireBuiltMarker(html, relative, marker, label) {
   if (!html.includes(marker)) {
     throw new Error(`Static shell QA failed: ${relative} is missing ${label}: ${marker}`);
@@ -418,9 +429,9 @@ for (const file of files) {
   const normalizedRelative = relative.replaceAll(path.sep, '/');
   const prefix = prefixFor(relative);
   let html = normalizeHead(await readFile(file, 'utf8'), prefix, normalizedRelative);
-  html = ensureFaqSchema(html);
   html = ensureBreadcrumbSchema(html, normalizedRelative);
   html = ensureArticleCta(html, prefix, relative);
+  html = ensureTrustBar(html, normalizedRelative);
 
   if (normalizedRelative !== 'index.html') {
     const shellCss = `<link rel="stylesheet" href="${assetHref(prefix, 'lumi-shell.css')}">`;
@@ -453,6 +464,7 @@ for (const file of files) {
     }
   }
 
+  html = ensureFaqSchema(html);
   html = cacheBustFixedAssets(html);
   await writeFile(file, html, 'utf8');
   updated += 1;
