@@ -15,25 +15,25 @@
 
   const articles = [
     {
-      slug: 'spa-cho-binh-thanh-gia-bao-nhieu',
-      title: 'Spa chó Bình Thạnh giá bao nhiêu? Bảng giá và cách chọn dịch vụ',
-      category: 'Spa & Grooming',
-      excerpt: 'Xem mức giá theo cân nặng, khác nhau giữa tắm vệ sinh, tắm + cạo và tắm + cắt tỉa tại Lumi Pet.',
-      image: 'https://images.pexels.com/photos/6131161/pexels-photo-6131161.jpeg?auto=compress&cs=tinysrgb&w=1200',
+      slug: 'danh-gia-thuc-te-khach-hang-lumi-pet-binh-thanh',
+      title: 'Khách hàng Bình Thạnh nói gì qua 187 đánh giá 4,9★ thực tế về Lumi Pet?',
+      category: 'Thực Chứng · 4,9★',
+      excerpt: 'Thống kê phân bổ sao công khai trên Google Maps (181 lượt 5★) và trích nguyên văn phản hồi thật theo từng dịch vụ.',
+      image: new URL('images/pet-real-80.jpg', rootUrl).href,
     },
     {
-      slug: 'khach-san-thu-cung-binh-thanh-gia-bao-nhieu',
-      title: 'Khách sạn thú cưng Bình Thạnh giá bao nhiêu? Cách tính theo ngày',
-      category: 'Pet Hotel',
-      excerpt: 'Bảng giá từ 100.000đ/ngày, cách tính ưu đãi lưu trú dài ngày và những thông tin nên chuẩn bị trước khi gửi bé.',
-      image: 'https://images.pexels.com/photos/7635904/pexels-photo-7635904.jpeg?auto=compress&cs=tinysrgb&w=1200',
+      slug: 'quy-chuan-ve-sinh-khu-khuan-uv-say-tay-lumi-pet',
+      title: 'Quy chuẩn vệ sinh, khử khuẩn UV mỗi ca & sấy tay 100% tại Lumi Pet',
+      category: 'An Toàn · Khử Khuẩn UV',
+      excerpt: 'Quy trình tiệt trùng kéo lược bằng tia UV giữa mỗi ca, khu mèo tách chó và lý do bỏ hoàn toàn lồng sấy nhiệt.',
+      image: new URL('images/pet-real-81.jpg', rootUrl).href,
     },
     {
-      slug: 'grooming-poodle-binh-thanh',
-      title: 'Grooming Poodle ở Bình Thạnh: khi nào nên cắt tỉa và giá thế nào?',
-      category: 'Poodle',
-      excerpt: 'Hướng dẫn chọn tắm + cạo hay tắm + cắt tỉa cho Poodle dựa trên độ rối, form lông và cân nặng.',
-      image: 'https://images.pexels.com/photos/19145875/pexels-photo-19145875.jpeg?auto=compress&cs=tinysrgb&w=1200',
+      slug: 'mot-ngay-thuc-te-tai-khach-san-thu-cung-lumi-pet-24-7',
+      title: 'Một ngày thực tế tại Khách sạn thú cưng Lumi Pet 24/7 Bình Thạnh',
+      category: 'Pet Hotel 24/7',
+      excerpt: 'Lịch chăm bé theo 5 khung giờ, trực đêm 24/7, phòng riêng máy lạnh 24/24 và gửi video tương tác Zalo mỗi ngày.',
+      image: new URL('images/pet-real-82.jpg', rootUrl).href,
     },
   ];
 
