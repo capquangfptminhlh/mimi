@@ -40,6 +40,7 @@ import {
 
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
+import { TrustStandardsStrip, TrustShowcase, VerifiedVisitUsSection } from './components/TrustShowcase';
 import PricingSection from './components/PricingSection';
 import EmailVoucherModal from './components/EmailVoucherModal';
 import { SPA_SERVICES, HOTEL_ROOMS, SHOP_PRODUCTS, CLIENT_REVIEWS, FAQS } from './data';
@@ -673,19 +674,22 @@ export default function App() {
               }
             }} />
 
-            {/* Seasonal Noel 2026 & Tet 2027 Booking Strip (100% thông tin thật) */}
-            <section aria-label="Lịch mùa lễ Noel 2026 và Tết Nguyên Đán 2027" className="bg-gradient-to-r from-orange-50 via-amber-50/70 to-teal-50/60 border-y border-orange-100 py-8 px-4">
+            {/* Verified 5-Point Trust Standards Strip right beneath Hero */}
+            <TrustStandardsStrip onViewPricing={() => setActiveTab('pricing')} />
+
+            {/* Seasonal New Year & Tet 2027 Booking Strip (100% thông tin thật) */}
+            <section aria-label="Lịch mùa lễ Năm Mới 2027 và Tết Nguyên Đán 2027" className="bg-gradient-to-r from-orange-50 via-amber-50/70 to-teal-50/60 border-b border-orange-100 py-8 px-4">
               <div className="max-w-7xl mx-auto">
                 <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
                   <div className="max-w-2xl">
                     <span className="inline-flex items-center gap-1.5 text-[11px] font-black uppercase tracking-wider text-orange-600 bg-white border border-orange-200 px-3 py-1 rounded-full mb-2.5">
-                      <span>🎄</span> Mùa cao điểm Noel 2026 &amp; Tết Nguyên Đán 2027
+                      <span>🧧</span> Chào Năm Mới 2027 &amp; Cao Điểm Tết Nguyên Đán 2027
                     </span>
                     <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900 font-display leading-snug">
-                      Mở nhận đặt lịch Spa đón lễ &amp; Giữ phòng Pet Hotel Tết 2027
+                      Mở nhận đặt lịch Spa đón Tết &amp; Giữ phòng Pet Hotel Tết 2027
                     </h2>
                     <p className="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">
-                      Nên chốt sớm khung giờ cắt tỉa trước <strong>7–14 ngày</strong> và giữ phòng lưu trú trước <strong>2–4 tuần</strong> để bé có không gian riêng máy lạnh 24/24 và không phải chờ lâu.
+                      Nên chốt sớm khung giờ cắt tỉa trước <strong>7–14 ngày</strong> và giữ phòng lưu trú trước <strong>2–4 tuần</strong> để bé có phòng riêng máy lạnh 24/24. Báo giá Tết liên hệ trực tiếp Hotline/Zalo <strong>0989 979 675</strong> để rõ trọn kỳ ngay từ đầu.
                     </p>
                   </div>
 
@@ -715,14 +719,14 @@ export default function App() {
                     >
                       <img
                         src="/images/vn-spa-noel-tet.jpg"
-                        alt="Tắm và cắt tỉa chó mèo đón Noel và Tết 2027 tại Lumi Pet"
+                        alt="Tắm và cắt tỉa chó mèo đón Năm Mới và Tết 2027 tại Lumi Pet"
                         loading="lazy"
                         className="w-16 h-16 rounded-xl object-cover shrink-0 group-hover:scale-105 transition-transform"
                       />
                       <div className="min-w-0">
                         <span className="block text-[10px] font-black uppercase text-orange-600">Spa &amp; Grooming</span>
                         <span className="block text-xs sm:text-sm font-extrabold text-slate-900 group-hover:text-orange-600 transition-colors">
-                          Tắm &amp; Cắt tỉa Noel, Tết →
+                          Tắm &amp; Cắt tỉa đón Tết →
                         </span>
                         <span className="block text-[11px] text-slate-500 truncate">Tắm từ 140k · Sấy tay 100%</span>
                       </div>
@@ -732,68 +736,14 @@ export default function App() {
               </div>
             </section>
 
-            {/* Why Choose Us Features Area */}
-            <section className="py-16 bg-white px-4">
-              <div className="max-w-7xl mx-auto">
-                <div className="text-center max-w-2xl mx-auto mb-12">
-                  <span className="text-orange-500 text-xs font-bold uppercase tracking-widest block mb-2">Thế mạnh vượt trội</span>
-                  <h2 className="text-3xl sm:text-4xl font-extrabold text-gray-900 font-display">
-                    Tại sao ba mẹ chọn <span className="text-orange-550">Lumi Pet</span>?
-                  </h2>
-                  <p className="text-gray-550 mt-3">Chúng tôi kết hợp trải nghiệm nghỉ dưỡng 5 sao sướng như hoàng gia cùng quy trình chăm sóc tỉ mỉ từng thói quen sinh hoạt của bé.</p>
-                </div>
-
-                <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
-                  <div className="vibrant-card bg-[#FFFBEB] p-5 sm:p-6 rounded-3xl border border-orange-100 text-center flex flex-col items-center">
-                    <div className="w-12 h-12 sm:w-14 sm:h-14 bg-orange-100 rounded-2xl flex items-center justify-center text-orange-500 text-2xl font-bold mb-3">🛡️</div>
-                    <h4 className="text-sm sm:text-base font-extrabold text-gray-800">An Toàn &amp; Sản Phẩm Cao Cấp</h4>
-                    <p className="text-xs sm:text-sm text-gray-500 mt-1.5 leading-relaxed">Sử dụng sữa tắm dịu nhẹ chuyên dụng cho chó mèo, an toàn cho da nhạy cảm.</p>
-                  </div>
-
-                  <div className="vibrant-card bg-[#FFFBEB] p-5 sm:p-6 rounded-3xl border border-orange-100 text-center flex flex-col items-center">
-                    <div className="w-12 h-12 sm:w-14 sm:h-14 bg-rose-100 rounded-2xl flex items-center justify-center text-rose-500 text-2xl font-bold mb-3">🥰</div>
-                    <h4 className="text-sm sm:text-base font-extrabold text-gray-800">Tận Tâm Như Gia Đình</h4>
-                    <p className="text-xs sm:text-sm text-gray-500 mt-1.5 leading-relaxed">Đội ngũ yêu thương thú cưng, thao tác nhẹ nhàng, kiên nhẫn để boss không bị stress.</p>
-                  </div>
-
-                  <div className="vibrant-card bg-[#FFFBEB] p-5 sm:p-6 rounded-3xl border border-orange-100 text-center flex flex-col items-center">
-                    <div className="w-12 h-12 sm:w-14 sm:h-14 bg-teal-100 rounded-2xl flex items-center justify-center text-teal-600 text-2xl font-bold mb-3">✨</div>
-                    <h4 className="text-sm sm:text-base font-extrabold text-gray-800">Vệ Sinh &amp; Khử Khuẩn</h4>
-                    <p className="text-xs sm:text-sm text-gray-500 mt-1.5 leading-relaxed">Không gian spa và phòng lưu trú riêng biệt, lau dọn khử khuẩn sạch sẽ mỗi ngày.</p>
-                  </div>
-
-                  <div className="vibrant-card bg-[#FFFBEB] p-5 sm:p-6 rounded-3xl border border-orange-100 text-center flex flex-col items-center">
-                    <div className="w-12 h-12 sm:w-14 sm:h-14 bg-amber-100 rounded-2xl flex items-center justify-center text-amber-600 text-2xl font-bold mb-3">🎥</div>
-                    <h4 className="text-sm sm:text-base font-extrabold text-gray-800">Cập Nhật Video Hằng Ngày</h4>
-                    <p className="text-xs sm:text-sm text-gray-500 mt-1.5 leading-relaxed">Khi gửi Hotel, nhân viên quay video tương tác gửi qua Zalo mỗi ngày để ba mẹ yên tâm.</p>
-                  </div>
-                </div>
-
-                {/* New Vietnamese Photo Gallery Showcase */}
-                <div className="mt-10 grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-5">
-                  {[
-                    { src: '/images/vn-bath-dog.jpg', title: 'Tắm vệ sinh sạch sẽ', sub: 'Sấy tay nhẹ nhàng' },
-                    { src: '/images/vn-spa-cat.jpg', title: 'Spa riêng cho Mèo', sub: 'Êm ái, không stress' },
-                    { src: '/images/vn-hotel-cabins.jpg', title: 'Khách sạn phòng riêng', sub: 'Máy lạnh 24/24' },
-                    { src: '/images/vn-pet-shop.jpg', title: 'Pet Shop Bình Thạnh', sub: '27 Võ Trường Toản' },
-                  ].map((photo, idx) => (
-                    <div key={idx} className="group relative rounded-2xl sm:rounded-3xl overflow-hidden shadow-md border border-orange-100 bg-white">
-                      <img
-                        src={photo.src}
-                        alt={photo.title}
-                        loading="lazy"
-                        className="w-full h-36 sm:h-48 object-cover transition-transform duration-700 group-hover:scale-108"
-                      />
-                      <div className="absolute inset-0 bg-gradient-to-t from-slate-900/75 via-transparent to-transparent" />
-                      <div className="absolute bottom-2.5 left-3 right-3 text-white">
-                        <div className="text-xs sm:text-sm font-black leading-tight">{photo.title}</div>
-                        <div className="text-[10px] sm:text-xs text-orange-200 font-semibold">{photo.sub}</div>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            </section>
+            {/* Transparent 10-Step Process, Real Comparison & 8-Photo Showcase */}
+            <TrustShowcase
+              onOpenBooking={(type) => {
+                setBookingFormData(prev => ({ ...prev, bookingType: type }));
+                setIsBookingModalOpen(true);
+              }}
+              onViewPricing={() => setActiveTab('pricing')}
+            />
 
             {/* Hot Spa & Hotel Promoted Section */}
             <section className="py-16 px-4">
@@ -950,41 +900,76 @@ export default function App() {
               </div>
             </section>
 
-            {/* Client Reviews Section */}
+            {/* Client Reviews Section with Real Google Maps Breakdown Card */}
             <section className="py-16 px-4 max-w-7xl mx-auto">
-              {/* Verified 5-Point Trust Bar */}
-              <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 mb-12">
-                <div className="bg-amber-50/80 border border-amber-200/70 rounded-2xl p-3.5 text-center">
-                  <div className="text-sm font-extrabold text-amber-700">4,9★ · 187 Đánh giá</div>
-                  <div className="text-[11px] text-gray-600 mt-0.5">181 lượt 5★ thật trên Google Maps</div>
-                </div>
-                <div className="bg-orange-50/70 border border-orange-200/70 rounded-2xl p-3.5 text-center">
-                  <div className="text-sm font-extrabold text-orange-700">100% Thợ Sấy Tay</div>
-                  <div className="text-[11px] text-gray-600 mt-0.5">Tuyệt đối không nhốt lồng sấy nhiệt</div>
-                </div>
-                <div className="bg-emerald-50/70 border border-emerald-200/70 rounded-2xl p-3.5 text-center">
-                  <div className="text-sm font-extrabold text-emerald-700">Khử Khuẩn UV Mỗi Ca</div>
-                  <div className="text-[11px] text-gray-600 mt-0.5">Tiệt trùng kéo, tông đơ &amp; bàn làm việc</div>
-                </div>
-                <div className="bg-sky-50/70 border border-sky-200/70 rounded-2xl p-3.5 text-center">
-                  <div className="text-sm font-extrabold text-sky-700">Khu Mèo Tách Chó</div>
-                  <div className="text-[11px] text-gray-600 mt-0.5">Phòng tắm &amp; Hotel yên tĩnh giảm stress</div>
-                </div>
-                <div className="bg-violet-50/70 border border-violet-200/70 rounded-2xl p-3.5 text-center col-span-2 sm:col-span-1">
-                  <div className="text-sm font-extrabold text-violet-700">Video Zalo Mỗi Ngày</div>
-                  <div className="text-[11px] text-gray-600 mt-0.5">Báo giá rõ trước khi làm · Trực 24/7</div>
-                </div>
+              <div className="text-center max-w-2xl mx-auto mb-8">
+                <span className="text-orange-550 text-xs font-bold uppercase tracking-widest block mb-2">Trích nguyên văn từ Google Maps · 4,9★ (187 đánh giá)</span>
+                <h2 className="text-3xl sm:text-4xl font-extrabold text-gray-900 font-display">Phản Hồi Thật Từ Khách Hàng Bình Thạnh</h2>
+                <p className="text-gray-550 text-sm mt-2">Toàn bộ số liệu và nhận xét dưới đây lấy nguyên văn từ hồ sơ Google Maps công khai tại 27 Võ Trường Toản — không chỉnh sửa, không tạo đánh giá ảo.</p>
               </div>
 
-              <div className="text-center max-w-2xl mx-auto mb-10">
-                <span className="text-orange-550 text-xs font-bold uppercase tracking-widest block mb-2">Trích nguyên văn từ Google Maps · 4,9★ (187 đánh giá)</span>
-                <h2 className="text-3xl font-extrabold text-gray-900 font-display">Phản Hồi Thật Từ Khách Hàng</h2>
-                <p className="text-gray-550 text-sm mt-2">Toàn bộ nhận xét dưới đây được trích nguyên văn từ khách hàng thực tế đã trải nghiệm tại Lumi Pet 27 Võ Trường Toản và lưu công khai trên Google Maps.</p>
+              {/* Verified Google Maps Rating Breakdown Card (100% Real Numbers) */}
+              <div className="bg-white rounded-[28px] border border-amber-200/80 shadow-md p-6 sm:p-8 mb-10 grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+                <div className="md:col-span-4 text-center md:text-left md:border-r md:border-orange-100 md:pr-6">
+                  <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 text-[11px] font-black mb-2">
+                    ✓ Đã xác thực trên Google Maps
+                  </div>
+                  <div className="flex items-baseline justify-center md:justify-start gap-2">
+                    <span className="text-5xl font-black text-slate-900 font-display">4,9</span>
+                    <span className="text-lg font-bold text-slate-400">/ 5,0</span>
+                  </div>
+                  <div className="flex items-center justify-center md:justify-start gap-1 text-amber-500 my-1.5">
+                    {[...Array(5)].map((_, i) => (
+                      <Star key={i} className="w-5 h-5 fill-amber-400 text-amber-500" />
+                    ))}
+                  </div>
+                  <p className="text-xs font-bold text-slate-600">
+                    Tổng cộng <strong>187 đánh giá</strong> công khai (<strong>96,8% là 5★</strong>)
+                  </p>
+                </div>
+
+                <div className="md:col-span-5 space-y-2">
+                  {[
+                    { stars: '5★', count: 181, pct: 96.8 },
+                    { stars: '4★', count: 2, pct: 1.1 },
+                    { stars: '3★', count: 1, pct: 0.5 },
+                    { stars: '2★', count: 0, pct: 0 },
+                    { stars: '1★', count: 3, pct: 1.6 },
+                  ].map((row) => (
+                    <div key={row.stars} className="flex items-center gap-2.5 text-xs">
+                      <span className="w-7 font-extrabold text-slate-700">{row.stars}</span>
+                      <div className="flex-1 h-2.5 rounded-full bg-slate-100 overflow-hidden">
+                        <div
+                          className="h-full rounded-full bg-gradient-to-r from-amber-400 to-orange-500"
+                          style={{ width: `${Math.max(row.pct, row.count > 0 ? 2 : 0)}%` }}
+                        />
+                      </div>
+                      <span className="w-16 text-right font-bold text-slate-600">{row.count} ({row.pct}%)</span>
+                    </div>
+                  ))}
+                </div>
+
+                <div className="md:col-span-3 flex flex-col gap-2.5">
+                  <a
+                    href="https://www.google.com/maps/place/?q=place_id:ChIJQQ1vLgApdTERzUEEgAktmsg"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="w-full inline-flex items-center justify-center gap-1.5 px-4 py-3 rounded-xl bg-orange-500 hover:bg-orange-600 text-white text-xs font-black shadow-sm transition-colors text-center"
+                  >
+                    Đối chiếu 187 review gốc →
+                  </a>
+                  <a
+                    href="/bai-viet/danh-gia-thuc-te-khach-hang-lumi-pet-binh-thanh/"
+                    className="w-full inline-flex items-center justify-center gap-1.5 px-4 py-3 rounded-xl bg-orange-50 hover:bg-orange-100 text-orange-700 border border-orange-200 text-xs font-black transition-colors text-center"
+                  >
+                    Đọc tổng hợp phản hồi
+                  </a>
+                </div>
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 {CLIENT_REVIEWS.map(rev => (
-                  <div key={rev.id} className="bg-white p-5 rounded-3xl border border-orange-100 shadow-sm flex flex-col justify-between">
+                  <div key={rev.id} className="bg-white p-5 rounded-3xl border border-orange-100 shadow-sm hover:shadow-md hover:border-orange-200 transition-all flex flex-col justify-between">
                     <div>
                       <div className="flex items-center space-x-1 text-sm text-amber-500 mb-2.5">
                         {[...Array(5)].map((_, i) => (
@@ -1008,24 +993,15 @@ export default function App() {
                   </div>
                 ))}
               </div>
-
-              <div className="text-center mt-8 flex flex-wrap items-center justify-center gap-3">
-                <a
-                  href="https://www.google.com/maps/place/?q=place_id:ChIJQQ1vLgApdTERzUEEgAktmsg"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-orange-500 hover:bg-orange-600 text-white text-xs font-bold shadow-sm transition-colors"
-                >
-                  Xem đủ 187 đánh giá gốc trên Google Maps →
-                </a>
-                <a
-                  href="/bai-viet/danh-gia-thuc-te-khach-hang-lumi-pet-binh-thanh/"
-                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white hover:bg-orange-50 text-orange-600 border border-orange-200 text-xs font-bold transition-colors"
-                >
-                  Đọc tổng hợp phản hồi khách Bình Thạnh
-                </a>
-              </div>
             </section>
+
+            {/* Verified Physical Store, Travel Times & Interactive Google Maps */}
+            <VerifiedVisitUsSection
+              onOpenBooking={(type) => {
+                setBookingFormData(prev => ({ ...prev, bookingType: type }));
+                setIsBookingModalOpen(true);
+              }}
+            />
           </div>
         )}
 
